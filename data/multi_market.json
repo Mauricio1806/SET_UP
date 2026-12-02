@@ -127,11 +127,11 @@
         "category": "vegetal",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 2.68,
-        "merc_price": 3.35,
-        "opt_monthly": 2.68,
-        "merc_monthly": 3.35,
-        "savings_eur": 0.67,
+        "best_price": 1.8,
+        "merc_price": 2.25,
+        "opt_monthly": 1.8,
+        "merc_monthly": 2.25,
+        "savings_eur": 0.45,
         "is_real_price": false
       },
       {
@@ -163,11 +163,11 @@
         "category": "vegetal",
         "qty": 2.0,
         "best_market": "DIA",
-        "best_price": 0.22,
-        "merc_price": 0.28,
-        "opt_monthly": 0.44,
-        "merc_monthly": 0.56,
-        "savings_eur": 0.12,
+        "best_price": 0.21,
+        "merc_price": 0.26,
+        "opt_monthly": 0.42,
+        "merc_monthly": 0.52,
+        "savings_eur": 0.1,
         "is_real_price": false
       },
       {
@@ -199,11 +199,11 @@
         "category": "gordura",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 3.28,
-        "merc_price": 4.1,
-        "opt_monthly": 3.28,
-        "merc_monthly": 4.1,
-        "savings_eur": 0.82,
+        "best_price": 3.2,
+        "merc_price": 4.0,
+        "opt_monthly": 3.2,
+        "merc_monthly": 4.0,
+        "savings_eur": 0.8,
         "is_real_price": false
       },
       {
@@ -271,9 +271,9 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 16.0,
+        "best_price": 28.0,
         "merc_price": null,
-        "opt_monthly": 8.0,
+        "opt_monthly": 14.0,
         "merc_monthly": null,
         "savings_eur": null,
         "is_real_price": true
@@ -295,11 +295,11 @@
         "category": "higiene",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 1.6,
-        "merc_price": 2.0,
-        "opt_monthly": 1.6,
-        "merc_monthly": 2.0,
-        "savings_eur": 0.4,
+        "best_price": 3.12,
+        "merc_price": 3.9,
+        "opt_monthly": 3.12,
+        "merc_monthly": 3.9,
+        "savings_eur": 0.78,
         "is_real_price": false
       },
       {
@@ -363,17 +363,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 188.72,
-    "total_otimizado": 179.01,
-    "total_economy": 9.71,
-    "pct_saved": 5.1,
+    "total_mercadona": 189.38,
+    "total_otimizado": 185.55,
+    "total_economy": 3.83,
+    "pct_saved": 2.0,
     "by_market": {
-      "DIA": 151.01000000000005,
-      "Amazon.es": 28.0
+      "DIA": 151.55000000000004,
+      "Amazon.es": 34.0
     },
     "city_name": "Granada",
-    "pct_total_saved": 5.1,
-    "updated": "2026-11-29 04:04 UTC"
+    "pct_total_saved": 2.0,
+    "updated": "2026-12-02 09:16 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -503,11 +503,11 @@
         "category": "vegetal",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 2.68,
-        "merc_price": 3.35,
-        "opt_monthly": 2.68,
-        "merc_monthly": 3.35,
-        "savings_eur": 0.67,
+        "best_price": 1.8,
+        "merc_price": 2.25,
+        "opt_monthly": 1.8,
+        "merc_monthly": 2.25,
+        "savings_eur": 0.45,
         "is_real_price": false
       },
       {
@@ -575,11 +575,11 @@
         "category": "gordura",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 3.28,
-        "merc_price": 4.1,
-        "opt_monthly": 3.28,
-        "merc_monthly": 4.1,
-        "savings_eur": 0.82,
+        "best_price": 3.2,
+        "merc_price": 4.0,
+        "opt_monthly": 3.2,
+        "merc_monthly": 4.0,
+        "savings_eur": 0.8,
         "is_real_price": false
       },
       {
@@ -647,9 +647,9 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 16.0,
+        "best_price": 28.0,
         "merc_price": null,
-        "opt_monthly": 8.0,
+        "opt_monthly": 14.0,
         "merc_monthly": null,
         "savings_eur": null,
         "is_real_price": true
@@ -671,11 +671,11 @@
         "category": "higiene",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 1.6,
-        "merc_price": 2.0,
-        "opt_monthly": 1.6,
-        "merc_monthly": 2.0,
-        "savings_eur": 0.4,
+        "best_price": 3.12,
+        "merc_price": 3.9,
+        "opt_monthly": 3.12,
+        "merc_monthly": 3.9,
+        "savings_eur": 0.78,
         "is_real_price": false
       },
       {
@@ -739,17 +739,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 191.0,
-    "total_otimizado": 180.85,
-    "total_economy": 10.15,
-    "pct_saved": 5.3,
+    "total_mercadona": 191.7,
+    "total_otimizado": 187.41,
+    "total_economy": 4.29,
+    "pct_saved": 2.2,
     "by_market": {
-      "DIA": 152.85000000000005,
-      "Amazon.es": 28.0
+      "DIA": 153.41000000000003,
+      "Amazon.es": 34.0
     },
     "city_name": "Alicante",
-    "pct_total_saved": 5.3,
-    "updated": "2026-11-29 04:04 UTC"
+    "pct_total_saved": 2.2,
+    "updated": "2026-12-02 09:16 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -879,11 +879,11 @@
         "category": "vegetal",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 2.68,
-        "merc_price": 3.35,
-        "opt_monthly": 2.68,
-        "merc_monthly": 3.35,
-        "savings_eur": 0.67,
+        "best_price": 1.8,
+        "merc_price": 2.25,
+        "opt_monthly": 1.8,
+        "merc_monthly": 2.25,
+        "savings_eur": 0.45,
         "is_real_price": false
       },
       {
@@ -915,11 +915,11 @@
         "category": "vegetal",
         "qty": 2.0,
         "best_market": "DIA",
-        "best_price": 0.22,
-        "merc_price": 0.28,
-        "opt_monthly": 0.44,
-        "merc_monthly": 0.56,
-        "savings_eur": 0.12,
+        "best_price": 0.21,
+        "merc_price": 0.26,
+        "opt_monthly": 0.42,
+        "merc_monthly": 0.52,
+        "savings_eur": 0.1,
         "is_real_price": false
       },
       {
@@ -951,11 +951,11 @@
         "category": "gordura",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 3.28,
-        "merc_price": 4.1,
-        "opt_monthly": 3.28,
-        "merc_monthly": 4.1,
-        "savings_eur": 0.82,
+        "best_price": 3.2,
+        "merc_price": 4.0,
+        "opt_monthly": 3.2,
+        "merc_monthly": 4.0,
+        "savings_eur": 0.8,
         "is_real_price": false
       },
       {
@@ -1023,9 +1023,9 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 16.0,
+        "best_price": 28.0,
         "merc_price": null,
-        "opt_monthly": 8.0,
+        "opt_monthly": 14.0,
         "merc_monthly": null,
         "savings_eur": null,
         "is_real_price": true
@@ -1047,11 +1047,11 @@
         "category": "higiene",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 1.6,
-        "merc_price": 2.0,
-        "opt_monthly": 1.6,
-        "merc_monthly": 2.0,
-        "savings_eur": 0.4,
+        "best_price": 3.12,
+        "merc_price": 3.9,
+        "opt_monthly": 3.12,
+        "merc_monthly": 3.9,
+        "savings_eur": 0.78,
         "is_real_price": false
       },
       {
@@ -1115,16 +1115,16 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 188.72,
-    "total_otimizado": 179.01,
-    "total_economy": 9.71,
-    "pct_saved": 5.1,
+    "total_mercadona": 189.38,
+    "total_otimizado": 185.55,
+    "total_economy": 3.83,
+    "pct_saved": 2.0,
     "by_market": {
-      "DIA": 151.01000000000005,
-      "Amazon.es": 28.0
+      "DIA": 151.55000000000004,
+      "Amazon.es": 34.0
     },
     "city_name": "Nerja",
-    "pct_total_saved": 5.1,
-    "updated": "2026-11-29 04:04 UTC"
+    "pct_total_saved": 2.0,
+    "updated": "2026-12-02 09:16 UTC"
   }
 }
