@@ -271,12 +271,12 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
@@ -364,16 +364,16 @@
       }
     ],
     "total_mercadona": 189.38,
-    "total_otimizado": 171.55,
-    "total_economy": 17.83,
-    "pct_saved": 9.4,
+    "total_otimizado": 186.05,
+    "total_economy": 3.33,
+    "pct_saved": 1.8,
     "by_market": {
       "DIA": 151.55000000000004,
-      "Amazon.es": 20.0
+      "Amazon.es": 34.5
     },
     "city_name": "Granada",
-    "pct_total_saved": 9.4,
-    "updated": "2026-12-06 19:42 UTC"
+    "pct_total_saved": 1.8,
+    "updated": "2026-12-07 04:22 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -647,12 +647,12 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
@@ -740,16 +740,16 @@
       }
     ],
     "total_mercadona": 191.7,
-    "total_otimizado": 173.41,
-    "total_economy": 18.29,
-    "pct_saved": 9.5,
+    "total_otimizado": 187.91,
+    "total_economy": 3.79,
+    "pct_saved": 2.0,
     "by_market": {
       "DIA": 153.41000000000003,
-      "Amazon.es": 20.0
+      "Amazon.es": 34.5
     },
     "city_name": "Alicante",
-    "pct_total_saved": 9.5,
-    "updated": "2026-12-06 19:42 UTC"
+    "pct_total_saved": 2.0,
+    "updated": "2026-12-07 04:22 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -1023,12 +1023,12 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
@@ -1116,15 +1116,15 @@
       }
     ],
     "total_mercadona": 189.38,
-    "total_otimizado": 171.55,
-    "total_economy": 17.83,
-    "pct_saved": 9.4,
+    "total_otimizado": 186.05,
+    "total_economy": 3.33,
+    "pct_saved": 1.8,
     "by_market": {
       "DIA": 151.55000000000004,
-      "Amazon.es": 20.0
+      "Amazon.es": 34.5
     },
     "city_name": "Nerja",
-    "pct_total_saved": 9.4,
-    "updated": "2026-12-06 19:42 UTC"
+    "pct_total_saved": 1.8,
+    "updated": "2026-12-07 04:22 UTC"
   }
 }
