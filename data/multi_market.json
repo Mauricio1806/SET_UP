@@ -163,11 +163,11 @@
         "category": "vegetal",
         "qty": 2.0,
         "best_market": "DIA",
-        "best_price": 0.22,
-        "merc_price": 0.28,
-        "opt_monthly": 0.44,
-        "merc_monthly": 0.56,
-        "savings_eur": 0.12,
+        "best_price": 0.16,
+        "merc_price": 0.2,
+        "opt_monthly": 0.32,
+        "merc_monthly": 0.4,
+        "savings_eur": 0.08,
         "is_real_price": false
       },
       {
@@ -319,11 +319,11 @@
         "category": "higiene",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 0.96,
-        "merc_price": 1.2,
-        "opt_monthly": 0.96,
-        "merc_monthly": 1.2,
-        "savings_eur": 0.24,
+        "best_price": 1.04,
+        "merc_price": 1.3,
+        "opt_monthly": 1.04,
+        "merc_monthly": 1.3,
+        "savings_eur": 0.26,
         "is_real_price": false
       },
       {
@@ -363,17 +363,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 189.42,
-    "total_otimizado": 184.57,
-    "total_economy": 4.85,
+    "total_mercadona": 189.36,
+    "total_otimizado": 184.53,
+    "total_economy": 4.83,
     "pct_saved": 2.6,
     "by_market": {
-      "DIA": 151.57000000000005,
+      "DIA": 151.53000000000003,
       "Amazon.es": 33.0
     },
     "city_name": "Granada",
     "pct_total_saved": 2.6,
-    "updated": "2026-12-10 01:38 UTC"
+    "updated": "2026-12-10 11:22 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -539,11 +539,11 @@
         "category": "vegetal",
         "qty": 2.0,
         "best_market": "DIA",
-        "best_price": 0.21,
-        "merc_price": 0.26,
-        "opt_monthly": 0.42,
-        "merc_monthly": 0.52,
-        "savings_eur": 0.1,
+        "best_price": 0.15,
+        "merc_price": 0.19,
+        "opt_monthly": 0.3,
+        "merc_monthly": 0.38,
+        "savings_eur": 0.08,
         "is_real_price": false
       },
       {
@@ -695,11 +695,11 @@
         "category": "higiene",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 0.96,
-        "merc_price": 1.2,
-        "opt_monthly": 0.96,
-        "merc_monthly": 1.2,
-        "savings_eur": 0.24,
+        "best_price": 1.04,
+        "merc_price": 1.3,
+        "opt_monthly": 1.04,
+        "merc_monthly": 1.3,
+        "savings_eur": 0.26,
         "is_real_price": false
       },
       {
@@ -739,17 +739,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 191.7,
-    "total_otimizado": 186.41,
+    "total_mercadona": 191.66,
+    "total_otimizado": 186.37,
     "total_economy": 5.29,
     "pct_saved": 2.8,
     "by_market": {
-      "DIA": 153.41000000000003,
+      "DIA": 153.37,
       "Amazon.es": 33.0
     },
     "city_name": "Alicante",
     "pct_total_saved": 2.8,
-    "updated": "2026-12-10 01:38 UTC"
+    "updated": "2026-12-10 11:22 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -915,11 +915,11 @@
         "category": "vegetal",
         "qty": 2.0,
         "best_market": "DIA",
-        "best_price": 0.22,
-        "merc_price": 0.28,
-        "opt_monthly": 0.44,
-        "merc_monthly": 0.56,
-        "savings_eur": 0.12,
+        "best_price": 0.16,
+        "merc_price": 0.2,
+        "opt_monthly": 0.32,
+        "merc_monthly": 0.4,
+        "savings_eur": 0.08,
         "is_real_price": false
       },
       {
@@ -1071,11 +1071,11 @@
         "category": "higiene",
         "qty": 1.0,
         "best_market": "DIA",
-        "best_price": 0.96,
-        "merc_price": 1.2,
-        "opt_monthly": 0.96,
-        "merc_monthly": 1.2,
-        "savings_eur": 0.24,
+        "best_price": 1.04,
+        "merc_price": 1.3,
+        "opt_monthly": 1.04,
+        "merc_monthly": 1.3,
+        "savings_eur": 0.26,
         "is_real_price": false
       },
       {
@@ -1115,16 +1115,16 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 189.42,
-    "total_otimizado": 184.57,
-    "total_economy": 4.85,
+    "total_mercadona": 189.36,
+    "total_otimizado": 184.53,
+    "total_economy": 4.83,
     "pct_saved": 2.6,
     "by_market": {
-      "DIA": 151.57000000000005,
+      "DIA": 151.53000000000003,
       "Amazon.es": 33.0
     },
     "city_name": "Nerja",
     "pct_total_saved": 2.6,
-    "updated": "2026-12-10 01:38 UTC"
+    "updated": "2026-12-10 11:22 UTC"
   }
 }
