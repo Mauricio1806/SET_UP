@@ -175,11 +175,11 @@
         "category": "gordura",
         "qty": 3.0,
         "best_market": "DIA",
-        "best_price": 1.64,
-        "merc_price": 2.05,
-        "opt_monthly": 4.92,
-        "merc_monthly": 6.15,
-        "savings_eur": 1.23,
+        "best_price": 1.56,
+        "merc_price": 1.95,
+        "opt_monthly": 4.68,
+        "merc_monthly": 5.85,
+        "savings_eur": 1.17,
         "is_real_price": false
       },
       {
@@ -187,11 +187,11 @@
         "category": "gordura",
         "qty": 0.5,
         "best_market": "DIA",
-        "best_price": 0.72,
-        "merc_price": 0.9,
-        "opt_monthly": 0.36,
-        "merc_monthly": 0.45,
-        "savings_eur": 0.09,
+        "best_price": 1.32,
+        "merc_price": 1.65,
+        "opt_monthly": 0.66,
+        "merc_monthly": 0.82,
+        "savings_eur": 0.16,
         "is_real_price": false
       },
       {
@@ -271,24 +271,24 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 20.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 20.0,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "champu anticaspa hombre",
@@ -363,16 +363,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 189.34,
-    "total_otimizado": 151.51,
-    "total_economy": 37.83,
-    "pct_saved": 20.0,
+    "total_mercadona": 189.41,
+    "total_otimizado": 186.07,
+    "total_economy": 3.34,
+    "pct_saved": 1.8,
     "by_market": {
-      "DIA": 151.51000000000002
+      "DIA": 151.57000000000002,
+      "Amazon.es": 34.5
     },
     "city_name": "Granada",
-    "pct_total_saved": 20.0,
-    "updated": "2026-12-17 17:26 UTC"
+    "pct_total_saved": 1.8,
+    "updated": "2026-12-18 17:03 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -550,11 +551,11 @@
         "category": "gordura",
         "qty": 3.0,
         "best_market": "DIA",
-        "best_price": 1.64,
-        "merc_price": 2.05,
-        "opt_monthly": 4.92,
-        "merc_monthly": 6.15,
-        "savings_eur": 1.23,
+        "best_price": 1.56,
+        "merc_price": 1.95,
+        "opt_monthly": 4.68,
+        "merc_monthly": 5.85,
+        "savings_eur": 1.17,
         "is_real_price": false
       },
       {
@@ -562,11 +563,11 @@
         "category": "gordura",
         "qty": 0.5,
         "best_market": "DIA",
-        "best_price": 0.72,
-        "merc_price": 0.9,
-        "opt_monthly": 0.36,
-        "merc_monthly": 0.45,
-        "savings_eur": 0.09,
+        "best_price": 1.32,
+        "merc_price": 1.65,
+        "opt_monthly": 0.66,
+        "merc_monthly": 0.82,
+        "savings_eur": 0.16,
         "is_real_price": false
       },
       {
@@ -646,24 +647,24 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 20.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 20.0,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "champu anticaspa hombre",
@@ -738,16 +739,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 191.66,
-    "total_otimizado": 153.37,
-    "total_economy": 38.29,
-    "pct_saved": 20.0,
+    "total_mercadona": 191.73,
+    "total_otimizado": 187.93,
+    "total_economy": 3.8,
+    "pct_saved": 2.0,
     "by_market": {
-      "DIA": 153.37
+      "DIA": 153.43,
+      "Amazon.es": 34.5
     },
     "city_name": "Alicante",
-    "pct_total_saved": 20.0,
-    "updated": "2026-12-17 17:26 UTC"
+    "pct_total_saved": 2.0,
+    "updated": "2026-12-18 17:03 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -925,11 +927,11 @@
         "category": "gordura",
         "qty": 3.0,
         "best_market": "DIA",
-        "best_price": 1.64,
-        "merc_price": 2.05,
-        "opt_monthly": 4.92,
-        "merc_monthly": 6.15,
-        "savings_eur": 1.23,
+        "best_price": 1.56,
+        "merc_price": 1.95,
+        "opt_monthly": 4.68,
+        "merc_monthly": 5.85,
+        "savings_eur": 1.17,
         "is_real_price": false
       },
       {
@@ -937,11 +939,11 @@
         "category": "gordura",
         "qty": 0.5,
         "best_market": "DIA",
-        "best_price": 0.72,
-        "merc_price": 0.9,
-        "opt_monthly": 0.36,
-        "merc_monthly": 0.45,
-        "savings_eur": 0.09,
+        "best_price": 1.32,
+        "merc_price": 1.65,
+        "opt_monthly": 0.66,
+        "merc_monthly": 0.82,
+        "savings_eur": 0.16,
         "is_real_price": false
       },
       {
@@ -1021,24 +1023,24 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 20.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 20.0,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "champu anticaspa hombre",
@@ -1113,15 +1115,16 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 189.34,
-    "total_otimizado": 151.51,
-    "total_economy": 37.83,
-    "pct_saved": 20.0,
+    "total_mercadona": 189.41,
+    "total_otimizado": 186.07,
+    "total_economy": 3.34,
+    "pct_saved": 1.8,
     "by_market": {
-      "DIA": 151.51000000000002
+      "DIA": 151.57000000000002,
+      "Amazon.es": 34.5
     },
     "city_name": "Nerja",
-    "pct_total_saved": 20.0,
-    "updated": "2026-12-17 17:26 UTC"
+    "pct_total_saved": 1.8,
+    "updated": "2026-12-18 17:03 UTC"
   }
 }
