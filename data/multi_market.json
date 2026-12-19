@@ -187,11 +187,11 @@
         "category": "gordura",
         "qty": 0.5,
         "best_market": "DIA",
-        "best_price": 1.32,
-        "merc_price": 1.65,
-        "opt_monthly": 0.66,
-        "merc_monthly": 0.82,
-        "savings_eur": 0.16,
+        "best_price": 0.72,
+        "merc_price": 0.9,
+        "opt_monthly": 0.36,
+        "merc_monthly": 0.45,
+        "savings_eur": 0.09,
         "is_real_price": false
       },
       {
@@ -271,12 +271,12 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
@@ -363,16 +363,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 189.41,
-    "total_otimizado": 151.57,
-    "total_economy": 37.84,
-    "pct_saved": 20.0,
+    "total_mercadona": 189.04,
+    "total_otimizado": 165.77,
+    "total_economy": 23.27,
+    "pct_saved": 12.3,
     "by_market": {
-      "DIA": 151.57000000000002
+      "DIA": 151.27000000000004,
+      "Amazon.es": 14.5
     },
     "city_name": "Granada",
-    "pct_total_saved": 20.0,
-    "updated": "2026-12-19 02:21 UTC"
+    "pct_total_saved": 12.3,
+    "updated": "2026-12-19 16:06 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -562,11 +563,11 @@
         "category": "gordura",
         "qty": 0.5,
         "best_market": "DIA",
-        "best_price": 1.32,
-        "merc_price": 1.65,
-        "opt_monthly": 0.66,
-        "merc_monthly": 0.82,
-        "savings_eur": 0.16,
+        "best_price": 0.72,
+        "merc_price": 0.9,
+        "opt_monthly": 0.36,
+        "merc_monthly": 0.45,
+        "savings_eur": 0.09,
         "is_real_price": false
       },
       {
@@ -646,12 +647,12 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
@@ -738,16 +739,17 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 191.73,
-    "total_otimizado": 153.43,
-    "total_economy": 38.3,
-    "pct_saved": 20.0,
+    "total_mercadona": 191.36,
+    "total_otimizado": 167.63,
+    "total_economy": 23.73,
+    "pct_saved": 12.4,
     "by_market": {
-      "DIA": 153.43
+      "DIA": 153.13000000000002,
+      "Amazon.es": 14.5
     },
     "city_name": "Alicante",
-    "pct_total_saved": 20.0,
-    "updated": "2026-12-19 02:21 UTC"
+    "pct_total_saved": 12.4,
+    "updated": "2026-12-19 16:06 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -937,11 +939,11 @@
         "category": "gordura",
         "qty": 0.5,
         "best_market": "DIA",
-        "best_price": 1.32,
-        "merc_price": 1.65,
-        "opt_monthly": 0.66,
-        "merc_monthly": 0.82,
-        "savings_eur": 0.16,
+        "best_price": 0.72,
+        "merc_price": 0.9,
+        "opt_monthly": 0.36,
+        "merc_monthly": 0.45,
+        "savings_eur": 0.09,
         "is_real_price": false
       },
       {
@@ -1021,12 +1023,12 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 29.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 14.5,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "proteina whey",
@@ -1113,15 +1115,16 @@
         "is_real_price": false
       }
     ],
-    "total_mercadona": 189.41,
-    "total_otimizado": 151.57,
-    "total_economy": 37.84,
-    "pct_saved": 20.0,
+    "total_mercadona": 189.04,
+    "total_otimizado": 165.77,
+    "total_economy": 23.27,
+    "pct_saved": 12.3,
     "by_market": {
-      "DIA": 151.57000000000002
+      "DIA": 151.27000000000004,
+      "Amazon.es": 14.5
     },
     "city_name": "Nerja",
-    "pct_total_saved": 20.0,
-    "updated": "2026-12-19 02:21 UTC"
+    "pct_total_saved": 12.3,
+    "updated": "2026-12-19 16:06 UTC"
   }
 }
