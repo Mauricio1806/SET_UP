@@ -283,12 +283,12 @@
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 20.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 20.0,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "champu anticaspa hombre",
@@ -364,16 +364,16 @@
       }
     ],
     "total_mercadona": 189.04,
-    "total_otimizado": 165.77,
-    "total_economy": 23.27,
-    "pct_saved": 12.3,
+    "total_otimizado": 185.77,
+    "total_economy": 3.27,
+    "pct_saved": 1.7,
     "by_market": {
       "DIA": 151.27000000000004,
-      "Amazon.es": 14.5
+      "Amazon.es": 34.5
     },
     "city_name": "Granada",
-    "pct_total_saved": 12.3,
-    "updated": "2026-12-19 16:06 UTC"
+    "pct_total_saved": 1.7,
+    "updated": "2026-12-20 02:20 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -659,12 +659,12 @@
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 20.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 20.0,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "champu anticaspa hombre",
@@ -740,16 +740,16 @@
       }
     ],
     "total_mercadona": 191.36,
-    "total_otimizado": 167.63,
-    "total_economy": 23.73,
-    "pct_saved": 12.4,
+    "total_otimizado": 187.63,
+    "total_economy": 3.73,
+    "pct_saved": 1.9,
     "by_market": {
       "DIA": 153.13000000000002,
-      "Amazon.es": 14.5
+      "Amazon.es": 34.5
     },
     "city_name": "Alicante",
-    "pct_total_saved": 12.4,
-    "updated": "2026-12-19 16:06 UTC"
+    "pct_total_saved": 1.9,
+    "updated": "2026-12-20 02:20 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -1035,12 +1035,12 @@
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": null,
+        "best_price": 20.0,
         "merc_price": null,
-        "opt_monthly": null,
+        "opt_monthly": 20.0,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": false
+        "is_real_price": true
       },
       {
         "query": "champu anticaspa hombre",
@@ -1116,15 +1116,15 @@
       }
     ],
     "total_mercadona": 189.04,
-    "total_otimizado": 165.77,
-    "total_economy": 23.27,
-    "pct_saved": 12.3,
+    "total_otimizado": 185.77,
+    "total_economy": 3.27,
+    "pct_saved": 1.7,
     "by_market": {
       "DIA": 151.27000000000004,
-      "Amazon.es": 14.5
+      "Amazon.es": 34.5
     },
     "city_name": "Nerja",
-    "pct_total_saved": 12.3,
-    "updated": "2026-12-19 16:06 UTC"
+    "pct_total_saved": 1.7,
+    "updated": "2026-12-20 02:20 UTC"
   }
 }
