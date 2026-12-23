@@ -271,9 +271,9 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 29.0,
+        "best_price": 21.0,
         "merc_price": null,
-        "opt_monthly": 14.5,
+        "opt_monthly": 10.5,
         "merc_monthly": null,
         "savings_eur": null,
         "is_real_price": true
@@ -364,16 +364,16 @@
       }
     ],
     "total_mercadona": 186.48,
-    "total_otimizado": 183.73,
-    "total_economy": 2.75,
-    "pct_saved": 1.5,
+    "total_otimizado": 179.73,
+    "total_economy": 6.75,
+    "pct_saved": 3.6,
     "by_market": {
       "DIA": 149.23000000000005,
-      "Amazon.es": 34.5
+      "Amazon.es": 30.5
     },
     "city_name": "Granada",
-    "pct_total_saved": 1.5,
-    "updated": "2026-12-22 18:15 UTC"
+    "pct_total_saved": 3.6,
+    "updated": "2026-12-23 03:34 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -647,9 +647,9 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 29.0,
+        "best_price": 21.0,
         "merc_price": null,
-        "opt_monthly": 14.5,
+        "opt_monthly": 10.5,
         "merc_monthly": null,
         "savings_eur": null,
         "is_real_price": true
@@ -740,16 +740,16 @@
       }
     ],
     "total_mercadona": 188.8,
-    "total_otimizado": 185.59,
-    "total_economy": 3.21,
-    "pct_saved": 1.7,
+    "total_otimizado": 181.59,
+    "total_economy": 7.21,
+    "pct_saved": 3.8,
     "by_market": {
       "DIA": 151.09000000000003,
-      "Amazon.es": 34.5
+      "Amazon.es": 30.5
     },
     "city_name": "Alicante",
-    "pct_total_saved": 1.7,
-    "updated": "2026-12-22 18:15 UTC"
+    "pct_total_saved": 3.8,
+    "updated": "2026-12-23 03:34 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -1023,9 +1023,9 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 29.0,
+        "best_price": 21.0,
         "merc_price": null,
-        "opt_monthly": 14.5,
+        "opt_monthly": 10.5,
         "merc_monthly": null,
         "savings_eur": null,
         "is_real_price": true
@@ -1116,15 +1116,15 @@
       }
     ],
     "total_mercadona": 186.48,
-    "total_otimizado": 183.73,
-    "total_economy": 2.75,
-    "pct_saved": 1.5,
+    "total_otimizado": 179.73,
+    "total_economy": 6.75,
+    "pct_saved": 3.6,
     "by_market": {
       "DIA": 149.23000000000005,
-      "Amazon.es": 34.5
+      "Amazon.es": 30.5
     },
     "city_name": "Nerja",
-    "pct_total_saved": 1.5,
-    "updated": "2026-12-22 18:15 UTC"
+    "pct_total_saved": 3.6,
+    "updated": "2026-12-23 03:34 UTC"
   }
 }
