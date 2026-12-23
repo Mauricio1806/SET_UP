@@ -1,16 +1,378 @@
 {
-  "generated_at": "2026-12-23T03:27:18.400636+00:00",
+  "generated_at": "2026-12-23T18:03:24.558619+00:00",
   "stats": {
-    "total_scraped": 114,
-    "total_ranked": 71,
-    "geocoded_ok": 53,
+    "total_scraped": 109,
+    "total_ranked": 72,
+    "geocoded_ok": 50,
     "total_prices": 161,
     "by_source": {
-      "pisos.com": 21,
-      "habitaclia": 93
+      "pisos.com": 17,
+      "habitaclia": 92
     }
   },
   "listings": [
+    {
+      "source": "pisos.com",
+      "city": "granada",
+      "title": "Piso en calle del Ebro",
+      "url": "https://www.pisos.com/alquilar/piso-zaidin_vergeles18007-64200111390_100500/",
+      "price": 650,
+      "location": "Zaidín-Vergeles (Distrito Zaidín. Granada Capital)",
+      "location_raw": "Zaidín-Vergeles (Distrito Zaidín. Granada Capital)",
+      "rooms": 1,
+      "m2": null,
+      "raw_details": "1 /33 destacado 650 € /mes piso en calle del ebro zaidín-vergeles (distrito zaidín. granada capital) 1 hab. 1 baño 39 m² bajo se alquila  acogedor apartamento en la calle ebro, una ubicación privilegiada a un paso del palacio de deportes, el metro y a esc... llamar contactar avísame si baja",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Zaidín-Vergeles (Distrito Zaidín. Granada Capital)",
+      "lat": 37.1512811,
+      "lon": -3.599239,
+      "pois": {
+        "supermarket": [
+          {
+            "name": "Dia",
+            "brand": "Dia",
+            "lat": 37.1541555,
+            "lon": -3.6004944,
+            "distance_meters": 338,
+            "walk_minutes": 4.2,
+            "address": "Avenida de Dílar 95",
+            "priority_brand": "Dia"
+          },
+          {
+            "name": "Dani",
+            "brand": "Supermercados Dani",
+            "lat": 37.1542542,
+            "lon": -3.6004721,
+            "distance_meters": 348,
+            "walk_minutes": 4.4,
+            "address": "Avenida de Dílar 93",
+            "priority_brand": null
+          },
+          {
+            "name": "TuSuper",
+            "brand": "",
+            "lat": 37.1542974,
+            "lon": -3.6026417,
+            "distance_meters": 451,
+            "walk_minutes": 5.6,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Mercadona",
+            "brand": "Mercadona",
+            "lat": 37.1502266,
+            "lon": -3.606373,
+            "distance_meters": 643,
+            "walk_minutes": 8.0,
+            "address": "Avenida de la Ilustración 51",
+            "priority_brand": "Mercadona"
+          },
+          {
+            "name": "Lidl",
+            "brand": "Lidl",
+            "lat": 37.1514614,
+            "lon": -3.5919793,
+            "distance_meters": 644,
+            "walk_minutes": 8.0,
+            "address": "Calle de la Sultana 7",
+            "priority_brand": "Lidl"
+          }
+        ],
+        "gym": [
+          {
+            "name": "Anytime Fitness",
+            "brand": "Anytime Fitness",
+            "lat": 37.1498704,
+            "lon": -3.5980804,
+            "distance_meters": 187,
+            "walk_minutes": 2.3,
+            "address": "Avenida de la Ilustración 125-127",
+            "priority_brand": "Anytime Fitness"
+          },
+          {
+            "name": "Shape Up",
+            "brand": "",
+            "lat": 37.1494184,
+            "lon": -3.6010861,
+            "distance_meters": 264,
+            "walk_minutes": 3.3,
+            "address": "Avenida de la Ilustración 107",
+            "priority_brand": null
+          },
+          {
+            "name": "Yoga Shala",
+            "brand": "",
+            "lat": 37.1501015,
+            "lon": -3.6020169,
+            "distance_meters": 279,
+            "walk_minutes": 3.5,
+            "address": "Calle Ogíjares 6",
+            "priority_brand": null
+          },
+          {
+            "name": "Hammer Box",
+            "brand": "",
+            "lat": 37.1502567,
+            "lon": -3.6027868,
+            "distance_meters": 334,
+            "walk_minutes": 4.2,
+            "address": "Calle Ogíjares",
+            "priority_brand": null
+          },
+          {
+            "name": "Tucuerpoenforma.es",
+            "brand": "",
+            "lat": 37.1507021,
+            "lon": -3.6034281,
+            "distance_meters": 377,
+            "walk_minutes": 4.7,
+            "address": "Calle Otura",
+            "priority_brand": null
+          }
+        ],
+        "pharmacy": [
+          {
+            "name": "Farmacia José María Ruiz Sequera",
+            "brand": "",
+            "lat": 37.1514774,
+            "lon": -3.5981678,
+            "distance_meters": 97,
+            "walk_minutes": 1.2,
+            "address": "Calle Ingeniero Santa Cruz 25",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Mingorance",
+            "brand": "",
+            "lat": 37.1524666,
+            "lon": -3.6010676,
+            "distance_meters": 209,
+            "walk_minutes": 2.6,
+            "address": "Avenida de Dílar 120",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Licenciada Alejandra Cerdá Olmedo",
+            "brand": "",
+            "lat": 37.1534988,
+            "lon": -3.5983284,
+            "distance_meters": 259,
+            "walk_minutes": 3.2,
+            "address": "Calle Poeta Gracián 11",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia PTS",
+            "brand": "",
+            "lat": 37.1498086,
+            "lon": -3.6018846,
+            "distance_meters": 286,
+            "walk_minutes": 3.6,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Elena Taboada",
+            "brand": "",
+            "lat": 37.154699,
+            "lon": -3.6007071,
+            "distance_meters": 402,
+            "walk_minutes": 5.0,
+            "address": "Avenida de Dílar 82",
+            "priority_brand": null
+          }
+        ],
+        "public_transport": [
+          {
+            "name": "Avenida de Dílar 4",
+            "brand": "",
+            "lat": 37.1516364,
+            "lon": -3.6010849,
+            "distance_meters": 168,
+            "walk_minutes": 2.1,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Avenida de Dílar 121",
+            "brand": "",
+            "lat": 37.1516605,
+            "lon": -3.6010838,
+            "distance_meters": 169,
+            "walk_minutes": 2.1,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Avenida de Dílar 134",
+            "brand": "",
+            "lat": 37.1515629,
+            "lon": -3.6012701,
+            "distance_meters": 183,
+            "walk_minutes": 2.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Avenida de Dílar 4",
+            "brand": "",
+            "lat": 37.1515847,
+            "lon": -3.6012641,
+            "distance_meters": 183,
+            "walk_minutes": 2.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Torre de Comares - Nuevo Los Cármenes",
+            "brand": "",
+            "lat": 37.1507142,
+            "lon": -3.5971354,
+            "distance_meters": 197,
+            "walk_minutes": 2.5,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "green_space": [
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1503607,
+            "lon": -3.5981918,
+            "distance_meters": 138,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1507415,
+            "lon": -3.6008705,
+            "distance_meters": 157,
+            "walk_minutes": 2.0,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Plaza Catedrática Asunción Linares",
+            "brand": "",
+            "lat": 37.150977,
+            "lon": -3.6021659,
+            "distance_meters": 262,
+            "walk_minutes": 3.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.153752,
+            "lon": -3.5972479,
+            "distance_meters": 327,
+            "walk_minutes": 4.1,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1542309,
+            "lon": -3.5997264,
+            "distance_meters": 331,
+            "walk_minutes": 4.1,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "restaurant": [
+          {
+            "name": "Boka",
+            "brand": "",
+            "lat": 37.149399,
+            "lon": -3.600025,
+            "distance_meters": 221,
+            "walk_minutes": 2.8,
+            "address": "Avenida de la Ilustración 115",
+            "priority_brand": null
+          },
+          {
+            "name": "La Mediterránea",
+            "brand": "",
+            "lat": 37.1494197,
+            "lon": -3.601001,
+            "distance_meters": 259,
+            "walk_minutes": 3.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Pasería de Lu",
+            "brand": "",
+            "lat": 37.149606,
+            "lon": -3.6015482,
+            "distance_meters": 277,
+            "walk_minutes": 3.5,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Esquinita de Pablo",
+            "brand": "",
+            "lat": 37.1499138,
+            "lon": -3.6018531,
+            "distance_meters": 277,
+            "walk_minutes": 3.5,
+            "address": "Avenida de la Ilustración 97",
+            "priority_brand": null
+          },
+          {
+            "name": "La Entreplanta",
+            "brand": "",
+            "lat": 37.1494167,
+            "lon": -3.6024806,
+            "distance_meters": 354,
+            "walk_minutes": 4.4,
+            "address": "Avenida de la Ilustración 67",
+            "priority_brand": null
+          }
+        ]
+      },
+      "nearest_supermarket_m": 338,
+      "nearest_supermarket_name": "Dia",
+      "nearest_supermarket_walk_min": 4.2,
+      "nearest_gym_m": 187,
+      "nearest_gym_name": "Anytime Fitness",
+      "nearest_gym_walk_min": 2.3,
+      "nearest_pharmacy_m": 97,
+      "nearest_pharmacy_name": "Farmacia José María Ruiz Sequera",
+      "nearest_pharmacy_walk_min": 1.2,
+      "nearest_public_transport_m": 168,
+      "nearest_public_transport_name": "Avenida de Dílar 4",
+      "nearest_public_transport_walk_min": 2.1,
+      "nearest_green_space_m": 138,
+      "nearest_green_space_name": "Sem nome",
+      "nearest_green_space_walk_min": 1.7,
+      "nearest_restaurant_m": 221,
+      "nearest_restaurant_name": "Boka",
+      "nearest_restaurant_walk_min": 2.8,
+      "scores": {
+        "price": 4.0,
+        "supermarket": 18.8,
+        "gym": 20,
+        "other_pois": 13.8,
+        "priority_brands": 10,
+        "penalty": 0,
+        "total": 66.5
+      },
+      "grade": "A — Muito bom",
+      "alerts": []
+    },
     {
       "source": "habitaclia",
       "city": "alicante",
@@ -323,368 +685,6 @@
       "alerts": []
     },
     {
-      "source": "pisos.com",
-      "city": "granada",
-      "title": "Casa en Barrio San Francisco",
-      "url": "https://www.pisos.com/alquilar/casa-beiro_san_francisco_javier-66693064330_100500/",
-      "price": 700,
-      "location": "San Francisco Javier (Distrito Beiro. Granada Capital)",
-      "location_raw": "San Francisco Javier (Distrito Beiro. Granada Capital)",
-      "rooms": 3,
-      "m2": null,
-      "raw_details": "1 /22 top 700 € /mes casa en barrio san francisco san francisco javier (distrito beiro. granada capital) 3 habs. 2 baños 120 m² **inmueble disponible exclusivamente para 2 personas con perfiles relacionados con sanidad o similares**\r\n- no mascotas, no fumadores\r\n- no estudiantes, no familias con hij",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "San Francisco Javier (Distrito Beiro. Granada Capital)",
-      "lat": 37.194328,
-      "lon": -3.6052172,
-      "pois": {
-        "supermarket": [
-          {
-            "name": "Aldi",
-            "brand": "Lidl",
-            "lat": 37.1970886,
-            "lon": -3.6047365,
-            "distance_meters": 310,
-            "walk_minutes": 3.9,
-            "address": "",
-            "priority_brand": "Lidl"
-          },
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1899117,
-            "lon": -3.6051339,
-            "distance_meters": 491,
-            "walk_minutes": 6.1,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Alcampo",
-            "brand": "Alcampo",
-            "lat": 37.1981731,
-            "lon": -3.6087694,
-            "distance_meters": 531,
-            "walk_minutes": 6.6,
-            "address": "Avenida Juan Pablo II 88",
-            "priority_brand": null
-          },
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1983784,
-            "lon": -3.6019441,
-            "distance_meters": 536,
-            "walk_minutes": 6.7,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Dia",
-            "brand": "Dia",
-            "lat": 37.1992503,
-            "lon": -3.6051133,
-            "distance_meters": 547,
-            "walk_minutes": 6.8,
-            "address": "",
-            "priority_brand": "Dia"
-          }
-        ],
-        "gym": [
-          {
-            "name": "Beone",
-            "brand": "Beone",
-            "lat": 37.1906798,
-            "lon": -3.6115239,
-            "distance_meters": 690,
-            "walk_minutes": 8.6,
-            "address": "Calle Ribera del Beiro",
-            "priority_brand": "BeOne"
-          },
-          {
-            "name": "BuenaVida",
-            "brand": "",
-            "lat": 37.1876892,
-            "lon": -3.6068458,
-            "distance_meters": 752,
-            "walk_minutes": 9.4,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Boxeo",
-            "brand": "",
-            "lat": 37.1996335,
-            "lon": -3.6109805,
-            "distance_meters": 780,
-            "walk_minutes": 9.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Nueva Tierra",
-            "brand": "",
-            "lat": 37.2000836,
-            "lon": -3.6112916,
-            "distance_meters": 836,
-            "walk_minutes": 10.5,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Flow",
-            "brand": "",
-            "lat": 37.1877594,
-            "lon": -3.6108615,
-            "distance_meters": 885,
-            "walk_minutes": 11.1,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "pharmacy": [
-          {
-            "name": "Farmacia Olivares Tamayo",
-            "brand": "",
-            "lat": 37.1948927,
-            "lon": -3.6045768,
-            "distance_meters": 85,
-            "walk_minutes": 1.1,
-            "address": "Avenida de Pulianas 43",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Raquel González Lozoya",
-            "brand": "",
-            "lat": 37.1967065,
-            "lon": -3.6043537,
-            "distance_meters": 275,
-            "walk_minutes": 3.4,
-            "address": "Avenida de Pulianas 67",
-            "priority_brand": null
-          },
-          {
-            "name": "Beiro",
-            "brand": "",
-            "lat": 37.1934787,
-            "lon": -3.6085184,
-            "distance_meters": 307,
-            "walk_minutes": 3.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Ambrosio Bolivar",
-            "brand": "",
-            "lat": 37.1939314,
-            "lon": -3.6086562,
-            "distance_meters": 308,
-            "walk_minutes": 3.8,
-            "address": "Avenida Juan Pablo II 5",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Ana María Blanca",
-            "brand": "",
-            "lat": 37.1959949,
-            "lon": -3.6092632,
-            "distance_meters": 403,
-            "walk_minutes": 5.0,
-            "address": "Avenida Juan Pablo II 68",
-            "priority_brand": null
-          }
-        ],
-        "public_transport": [
-          {
-            "name": "Ribera del Beiro 43",
-            "brand": "",
-            "lat": 37.1939664,
-            "lon": -3.604887,
-            "distance_meters": 50,
-            "walk_minutes": 0.6,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Ribera del Beiro - Frente a 43",
-            "brand": "",
-            "lat": 37.1938784,
-            "lon": -3.6047031,
-            "distance_meters": 68,
-            "walk_minutes": 0.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Avenida de Pulianas 2",
-            "brand": "",
-            "lat": 37.1930008,
-            "lon": -3.6043093,
-            "distance_meters": 168,
-            "walk_minutes": 2.1,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Avenida de Pulianas 2",
-            "brand": "",
-            "lat": 37.1928343,
-            "lon": -3.6041813,
-            "distance_meters": 190,
-            "walk_minutes": 2.4,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Avenida de Pulianas 63",
-            "brand": "",
-            "lat": 37.1963323,
-            "lon": -3.6043334,
-            "distance_meters": 236,
-            "walk_minutes": 3.0,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "green_space": [
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1970266,
-            "lon": -3.6071224,
-            "distance_meters": 344,
-            "walk_minutes": 4.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1911717,
-            "lon": -3.6069099,
-            "distance_meters": 382,
-            "walk_minutes": 4.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Plaza del Ceramista Agustín Morales Alguacil",
-            "brand": "",
-            "lat": 37.1963457,
-            "lon": -3.6087602,
-            "distance_meters": 386,
-            "walk_minutes": 4.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1975264,
-            "lon": -3.6086726,
-            "distance_meters": 469,
-            "walk_minutes": 5.9,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1937797,
-            "lon": -3.6106247,
-            "distance_meters": 483,
-            "walk_minutes": 6.0,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "restaurant": [
-          {
-            "name": "La tienda del pollo asado",
-            "brand": "",
-            "lat": 37.1941797,
-            "lon": -3.6087059,
-            "distance_meters": 309,
-            "walk_minutes": 3.9,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Bar-Asador Mariano el Pescador",
-            "brand": "",
-            "lat": 37.190418,
-            "lon": -3.6087771,
-            "distance_meters": 537,
-            "walk_minutes": 6.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Pizzería La Nonna",
-            "brand": "",
-            "lat": 37.1905672,
-            "lon": -3.6094572,
-            "distance_meters": 562,
-            "walk_minutes": 7.0,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Mesón La Cartuja",
-            "brand": "",
-            "lat": 37.1897997,
-            "lon": -3.6008024,
-            "distance_meters": 638,
-            "walk_minutes": 8.0,
-            "address": "Paseo de Cartuja 35",
-            "priority_brand": null
-          },
-          {
-            "name": "Tendido 1",
-            "brand": "",
-            "lat": 37.1887778,
-            "lon": -3.6073577,
-            "distance_meters": 646,
-            "walk_minutes": 8.1,
-            "address": "Avenida Doctor Olóriz 25",
-            "priority_brand": null
-          }
-        ]
-      },
-      "nearest_supermarket_m": 310,
-      "nearest_supermarket_name": "Aldi",
-      "nearest_supermarket_walk_min": 3.9,
-      "nearest_gym_m": 690,
-      "nearest_gym_name": "Beone",
-      "nearest_gym_walk_min": 8.6,
-      "nearest_pharmacy_m": 85,
-      "nearest_pharmacy_name": "Farmacia Olivares Tamayo",
-      "nearest_pharmacy_walk_min": 1.1,
-      "nearest_public_transport_m": 50,
-      "nearest_public_transport_name": "Ribera del Beiro 43",
-      "nearest_public_transport_walk_min": 0.6,
-      "nearest_green_space_m": 344,
-      "nearest_green_space_name": "Sem nome",
-      "nearest_green_space_walk_min": 4.3,
-      "nearest_restaurant_m": 309,
-      "nearest_restaurant_name": "La tienda del pollo asado",
-      "nearest_restaurant_walk_min": 3.9,
-      "scores": {
-        "price": 2.0,
-        "supermarket": 18.8,
-        "gym": 15.0,
-        "other_pois": 13.8,
-        "priority_brands": 10,
-        "penalty": 0,
-        "total": 59.5
-      },
-      "grade": "B — Bom",
-      "alerts": []
-    },
-    {
       "source": "habitaclia",
       "city": "alicante",
       "title": "Piso con ascensor en alquiler en Centro",
@@ -991,6 +991,628 @@
         "priority_brands": 5.0,
         "penalty": 0,
         "total": 59.2
+      },
+      "grade": "B — Bom",
+      "alerts": []
+    },
+    {
+      "source": "pisos.com",
+      "city": "granada",
+      "title": "Ático en calle de Lucena, 4",
+      "url": "https://www.pisos.com/alquilar/atico-granada_capital_centro_catedral18001-69174036281_100500/",
+      "price": 825,
+      "location": "Centro-Catedral (Granada Capital)",
+      "location_raw": "Centro-Catedral (Granada Capital)",
+      "rooms": 2,
+      "m2": null,
+      "raw_details": "1 /25 destacado 825 € /mes ático en calle de lucena, 4 centro-catedral (granada capital) 2 habs. 1 baño 75 m² se requieren 2 meses de fianza\nsin honorarios para el inquilino\n\nático en alquiler en calle lucena – granada\n\nático sin amueblar s... llamar contactar avísame si baja",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Centro-Catedral (Granada Capital)",
+      "lat": 37.1750402,
+      "lon": -3.5906528,
+      "pois": {
+        "supermarket": [
+          {
+            "name": "Covirán",
+            "brand": "Covirán",
+            "lat": 37.1732444,
+            "lon": -3.5929959,
+            "distance_meters": 288,
+            "walk_minutes": 3.6,
+            "address": "",
+            "priority_brand": "Covirán"
+          },
+          {
+            "name": "Rapid",
+            "brand": "",
+            "lat": 37.1753717,
+            "lon": -3.596225,
+            "distance_meters": 495,
+            "walk_minutes": 6.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Covirán",
+            "brand": "Covirán",
+            "lat": 37.1785817,
+            "lon": -3.5981683,
+            "distance_meters": 774,
+            "walk_minutes": 9.7,
+            "address": "",
+            "priority_brand": "Covirán"
+          },
+          {
+            "name": "Covirán",
+            "brand": "Covirán",
+            "lat": 37.1825762,
+            "lon": -3.5928839,
+            "distance_meters": 861,
+            "walk_minutes": 10.8,
+            "address": "",
+            "priority_brand": "Covirán"
+          },
+          {
+            "name": "Mercadona",
+            "brand": "Mercadona",
+            "lat": 37.1685222,
+            "lon": -3.5967706,
+            "distance_meters": 905,
+            "walk_minutes": 11.3,
+            "address": "",
+            "priority_brand": "Mercadona"
+          }
+        ],
+        "gym": [
+          {
+            "name": "Sano",
+            "brand": "",
+            "lat": 37.1701972,
+            "lon": -3.5964234,
+            "distance_meters": 743,
+            "walk_minutes": 9.3,
+            "address": "",
+            "priority_brand": "Sano"
+          },
+          {
+            "name": "Inbo Pilates",
+            "brand": "",
+            "lat": 37.1664781,
+            "lon": -3.5956561,
+            "distance_meters": 1050,
+            "walk_minutes": 13.1,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Do It!",
+            "brand": "",
+            "lat": 37.1707614,
+            "lon": -3.6014145,
+            "distance_meters": 1066,
+            "walk_minutes": 13.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Move It Center",
+            "brand": "",
+            "lat": 37.1661067,
+            "lon": -3.596288,
+            "distance_meters": 1112,
+            "walk_minutes": 13.9,
+            "address": "Calle Sos del Rey Católico 5",
+            "priority_brand": null
+          },
+          {
+            "name": "Club Ortiz",
+            "brand": "",
+            "lat": 37.1661796,
+            "lon": -3.596985,
+            "distance_meters": 1134,
+            "walk_minutes": 14.2,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "pharmacy": [
+          {
+            "name": "Farmacia San Cecilio",
+            "brand": "",
+            "lat": 37.1725525,
+            "lon": -3.5924806,
+            "distance_meters": 321,
+            "walk_minutes": 4.0,
+            "address": "Calle Molinos 32",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Realejo 2",
+            "brand": "",
+            "lat": 37.1735252,
+            "lon": -3.5939451,
+            "distance_meters": 337,
+            "walk_minutes": 4.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Eloína Pérez de Andrade",
+            "brand": "",
+            "lat": 37.1740751,
+            "lon": -3.5962074,
+            "distance_meters": 504,
+            "walk_minutes": 6.3,
+            "address": "Calle Jesús y María 9",
+            "priority_brand": null
+          },
+          {
+            "name": "Pharmacia Plaza Nueva",
+            "brand": "",
+            "lat": 37.1769748,
+            "lon": -3.5961845,
+            "distance_meters": 535,
+            "walk_minutes": 6.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Olivares",
+            "brand": "",
+            "lat": 37.1762383,
+            "lon": -3.5966083,
+            "distance_meters": 544,
+            "walk_minutes": 6.8,
+            "address": "Calle Reyes Católicos 48",
+            "priority_brand": null
+          }
+        ],
+        "public_transport": [
+          {
+            "name": "Alhambra - Puerta de la Justicia",
+            "brand": "",
+            "lat": 37.1756837,
+            "lon": -3.5898221,
+            "distance_meters": 103,
+            "walk_minutes": 1.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Puerta de la Justicia",
+            "brand": "",
+            "lat": 37.1756906,
+            "lon": -3.5898317,
+            "distance_meters": 103,
+            "walk_minutes": 1.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Arquitecto García Paredes - Frente a 4",
+            "brand": "",
+            "lat": 37.1743464,
+            "lon": -3.5898539,
+            "distance_meters": 105,
+            "walk_minutes": 1.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Hotel Alhambra Palace",
+            "brand": "",
+            "lat": 37.1743646,
+            "lon": -3.5893981,
+            "distance_meters": 134,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Auditorio Manuel de Falla - Carmen de los Mártires",
+            "brand": "",
+            "lat": 37.1743526,
+            "lon": -3.5893609,
+            "distance_meters": 138,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "green_space": [
+          {
+            "name": "Plaza Campo del Príncipe",
+            "brand": "",
+            "lat": 37.17302,
+            "lon": -3.5920786,
+            "distance_meters": 258,
+            "walk_minutes": 3.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Placeta del Rey Chico",
+            "brand": "",
+            "lat": 37.1788361,
+            "lon": -3.588496,
+            "distance_meters": 463,
+            "walk_minutes": 5.8,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Parque del Cuarto Real de Santo Domingo",
+            "brand": "",
+            "lat": 37.171623,
+            "lon": -3.5943219,
+            "distance_meters": 500,
+            "walk_minutes": 6.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1741945,
+            "lon": -3.5838915,
+            "distance_meters": 606,
+            "walk_minutes": 7.6,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.169582,
+            "lon": -3.5927109,
+            "distance_meters": 634,
+            "walk_minutes": 7.9,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "restaurant": [
+          {
+            "name": "Hotel América",
+            "brand": "",
+            "lat": 37.1760194,
+            "lon": -3.5884348,
+            "distance_meters": 225,
+            "walk_minutes": 2.8,
+            "address": "Calle Real de la Alhambra 53",
+            "priority_brand": null
+          },
+          {
+            "name": "Carmen de San Miguel",
+            "brand": "",
+            "lat": 37.1751964,
+            "lon": -3.5932736,
+            "distance_meters": 233,
+            "walk_minutes": 2.9,
+            "address": "Calle Torres Bermejas 3",
+            "priority_brand": null
+          },
+          {
+            "name": "El Jergón",
+            "brand": "",
+            "lat": 37.173737,
+            "lon": -3.5931273,
+            "distance_meters": 263,
+            "walk_minutes": 3.3,
+            "address": "Cuesta del Realejo 10",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1737209,
+            "lon": -3.5931998,
+            "distance_meters": 269,
+            "walk_minutes": 3.4,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Meson Tabarka",
+            "brand": "",
+            "lat": 37.1729604,
+            "lon": -3.592523,
+            "distance_meters": 284,
+            "walk_minutes": 3.6,
+            "address": "",
+            "priority_brand": null
+          }
+        ]
+      },
+      "nearest_supermarket_m": 288,
+      "nearest_supermarket_name": "Covirán",
+      "nearest_supermarket_walk_min": 3.6,
+      "nearest_gym_m": 743,
+      "nearest_gym_name": "Sano",
+      "nearest_gym_walk_min": 9.3,
+      "nearest_pharmacy_m": 321,
+      "nearest_pharmacy_name": "Farmacia San Cecilio",
+      "nearest_pharmacy_walk_min": 4.0,
+      "nearest_public_transport_m": 103,
+      "nearest_public_transport_name": "Alhambra - Puerta de la Justicia",
+      "nearest_public_transport_walk_min": 1.3,
+      "nearest_green_space_m": 258,
+      "nearest_green_space_name": "Plaza Campo del Príncipe",
+      "nearest_green_space_walk_min": 3.2,
+      "nearest_restaurant_m": 225,
+      "nearest_restaurant_name": "Hotel América",
+      "nearest_restaurant_walk_min": 2.8,
+      "scores": {
+        "price": 0,
+        "supermarket": 18.8,
+        "gym": 15.0,
+        "other_pois": 13.8,
+        "priority_brands": 7.5,
+        "penalty": 0,
+        "total": 55.0
+      },
+      "grade": "B — Bom",
+      "alerts": []
+    },
+    {
+      "source": "pisos.com",
+      "city": "granada",
+      "title": "Piso en calle Santa Clotilde, 16",
+      "url": "https://www.pisos.com/alquilar/piso-camino_de_ronda-68353538513_108500/",
+      "price": 350,
+      "location": "Camino de Ronda (Distrito Ronda. Granada Capital)",
+      "location_raw": "Camino de Ronda (Distrito Ronda. Granada Capital)",
+      "rooms": 4,
+      "m2": null,
+      "raw_details": "1 /19 destacado 350 € /mes piso en calle santa clotilde, 16 camino de ronda (distrito ronda. granada capital) 4 habs. 2 baños 89 m² 2ª planta piso en alquiler por habitaciones - centro de granada. ¡oportunidad perfecta para estudiantes y profesionales! te presentamos este... llamar contactar avísame",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Piso en calle Santa Clotilde, 16",
+      "lat": 37.1793197,
+      "lon": -3.6123973,
+      "pois": {
+        "supermarket": [],
+        "gym": [
+          {
+            "name": "Abarlés Squash Granada",
+            "brand": "",
+            "lat": 37.1796463,
+            "lon": -3.6136349,
+            "distance_meters": 116,
+            "walk_minutes": 1.4,
+            "address": "Calle Santo Tomás de Villanueva 5",
+            "priority_brand": null
+          },
+          {
+            "name": "Zentro",
+            "brand": "",
+            "lat": 37.1786986,
+            "lon": -3.6112125,
+            "distance_meters": 126,
+            "walk_minutes": 1.6,
+            "address": "Camino de Ronda 127",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1807465,
+            "lon": -3.6124774,
+            "distance_meters": 159,
+            "walk_minutes": 2.0,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Brooklyn Fitboxing",
+            "brand": "",
+            "lat": 37.1766492,
+            "lon": -3.6111191,
+            "distance_meters": 318,
+            "walk_minutes": 4.0,
+            "address": "Calle Arabial 80",
+            "priority_brand": null
+          },
+          {
+            "name": "Synergym Granada Campus",
+            "brand": "",
+            "lat": 37.1848241,
+            "lon": -3.6096095,
+            "distance_meters": 660,
+            "walk_minutes": 8.3,
+            "address": "Calle Halcón",
+            "priority_brand": "Synergym"
+          }
+        ],
+        "pharmacy": [
+          {
+            "name": "Farmacia Pablo Fernández Sánchez",
+            "brand": "",
+            "lat": 37.1797639,
+            "lon": -3.6133267,
+            "distance_meters": 96,
+            "walk_minutes": 1.2,
+            "address": "Calle Arabial 109",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia San Vicente",
+            "brand": "",
+            "lat": 37.1792275,
+            "lon": -3.6111546,
+            "distance_meters": 111,
+            "walk_minutes": 1.4,
+            "address": "Camino de Ronda 158",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Mónica",
+            "brand": "",
+            "lat": 37.1775246,
+            "lon": -3.6117473,
+            "distance_meters": 208,
+            "walk_minutes": 2.6,
+            "address": "Calle Méndez Núñez 12",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia La Botica de Dulce",
+            "brand": "",
+            "lat": 37.1780883,
+            "lon": -3.6104773,
+            "distance_meters": 218,
+            "walk_minutes": 2.7,
+            "address": "Camino de Ronda 146",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia del Pilar",
+            "brand": "",
+            "lat": 37.1783678,
+            "lon": -3.6100074,
+            "distance_meters": 237,
+            "walk_minutes": 3.0,
+            "address": "Calle Gonzalo Gallas 1",
+            "priority_brand": null
+          }
+        ],
+        "public_transport": [
+          {
+            "name": "Arabial 101",
+            "brand": "",
+            "lat": 37.1794664,
+            "lon": -3.6130118,
+            "distance_meters": 57,
+            "walk_minutes": 0.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Camino de Ronda 125",
+            "brand": "",
+            "lat": 37.178518,
+            "lon": -3.6110456,
+            "distance_meters": 149,
+            "walk_minutes": 1.9,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Camino de Ronda 172",
+            "brand": "",
+            "lat": 37.1806966,
+            "lon": -3.6121438,
+            "distance_meters": 155,
+            "walk_minutes": 1.9,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Arabial - Centro Comercial",
+            "brand": "",
+            "lat": 37.1778582,
+            "lon": -3.6121924,
+            "distance_meters": 164,
+            "walk_minutes": 2.0,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Camino de Ronda 148",
+            "brand": "",
+            "lat": 37.1784014,
+            "lon": -3.6107529,
+            "distance_meters": 178,
+            "walk_minutes": 2.2,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "green_space": [
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.176966,
+            "lon": -3.6123951,
+            "distance_meters": 262,
+            "walk_minutes": 3.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1768677,
+            "lon": -3.6122322,
+            "distance_meters": 273,
+            "walk_minutes": 3.4,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1784859,
+            "lon": -3.6089524,
+            "distance_meters": 319,
+            "walk_minutes": 4.0,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1787173,
+            "lon": -3.6086742,
+            "distance_meters": 337,
+            "walk_minutes": 4.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.176496,
+            "lon": -3.6138649,
+            "distance_meters": 340,
+            "walk_minutes": 4.2,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "restaurant": []
+      },
+      "nearest_supermarket_m": null,
+      "nearest_supermarket_name": null,
+      "nearest_supermarket_walk_min": null,
+      "nearest_gym_m": 116,
+      "nearest_gym_name": "Abarlés Squash Granada",
+      "nearest_gym_walk_min": 1.4,
+      "nearest_pharmacy_m": 96,
+      "nearest_pharmacy_name": "Farmacia Pablo Fernández Sánchez",
+      "nearest_pharmacy_walk_min": 1.2,
+      "nearest_public_transport_m": 57,
+      "nearest_public_transport_name": "Arabial 101",
+      "nearest_public_transport_walk_min": 0.7,
+      "nearest_green_space_m": 262,
+      "nearest_green_space_name": "Sem nome",
+      "nearest_green_space_walk_min": 3.3,
+      "nearest_restaurant_m": null,
+      "nearest_restaurant_name": null,
+      "nearest_restaurant_walk_min": null,
+      "scores": {
+        "price": 16.0,
+        "supermarket": 0,
+        "gym": 20,
+        "other_pois": 15,
+        "priority_brands": 2.5,
+        "penalty": 0,
+        "total": 53.5
       },
       "grade": "B — Bom",
       "alerts": []
@@ -1618,315 +2240,164 @@
       "alerts": []
     },
     {
-      "source": "pisos.com",
-      "city": "granada",
-      "title": "Piso en calle Rejas de la Virgen, 36",
-      "url": "https://www.pisos.com/alquilar/piso-figares_san_anton18005-65087358886_100500/",
-      "price": 850,
-      "location": "Figares-San Antón (Granada Capital)",
-      "location_raw": "Figares-San Antón (Granada Capital)",
-      "rooms": 3,
+      "source": "habitaclia",
+      "city": "alicante",
+      "title": "Piso con balcón en alquiler en Carrer Francisco Giner de los Ríos 9",
+      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/carrer-francisco-giner-de-los-rios-9/pla-carolinas/alicante-alacant/b5657dff-bdfd-4b04-88d9-ddadd562f41b/d",
+      "price": 200,
+      "location": "",
+      "location_raw": "",
+      "rooms": null,
       "m2": null,
-      "raw_details": "1 /24 premium 850 € /mes piso en calle rejas de la virgen, 36 figares-san antón (granada capital) 3 habs. 1 baño 83 m² 1ª planta se presenta esta excelente oportunidad para alquilar un piso en una ubicación privilegiada junto al mercadona y a pocos pasos del ... llamar contactar avísame si baja",
+      "raw_details": "1/21 1.200 €/mes piso con balcón en alquiler en carrer francisco giner de los ríos 9 pla - carolinas, alicante / alacant 100 m² 3 hab. 1 baños 4º",
       "kitchen_type": "unknown",
       "has_cooktop_only": false,
       "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Figares-San Antón (Granada Capital)",
-      "lat": 37.1665169,
-      "lon": -3.6040862,
+      "_geocoded": false,
+      "_geocoded_from": "fallback:city_center",
+      "lat": 38.3452,
+      "lon": -0.481,
       "pois": {
         "supermarket": [
           {
-            "name": "Alcampo",
-            "brand": "Alcampo",
-            "lat": 37.166988,
-            "lon": -3.6031146,
-            "distance_meters": 101,
-            "walk_minutes": 1.3,
+            "name": "Spar",
+            "brand": "Spar",
+            "lat": 38.3451037,
+            "lon": -0.4794691,
+            "distance_meters": 134,
+            "walk_minutes": 1.7,
             "address": "",
             "priority_brand": null
           },
           {
-            "name": "Mercadona",
-            "brand": "Mercadona",
-            "lat": 37.1673041,
-            "lon": -3.6048696,
-            "distance_meters": 112,
-            "walk_minutes": 1.4,
-            "address": "Camino de Ronda 43",
-            "priority_brand": "Mercadona"
+            "name": "Carrefour City",
+            "brand": "",
+            "lat": 38.3448914,
+            "lon": -0.4837271,
+            "distance_meters": 240,
+            "walk_minutes": 3.0,
+            "address": "",
+            "priority_brand": "Carrefour"
           },
           {
-            "name": "Tusuper",
+            "name": "Udaco",
             "brand": "",
-            "lat": 37.1649385,
-            "lon": -3.6024323,
-            "distance_meters": 229,
-            "walk_minutes": 2.9,
+            "lat": 38.3459736,
+            "lon": -0.4839068,
+            "distance_meters": 268,
+            "walk_minutes": 3.3,
             "address": "",
             "priority_brand": null
           },
           {
-            "name": "El Jamón",
-            "brand": "El Jamón",
-            "lat": 37.1689135,
-            "lon": -3.6026971,
-            "distance_meters": 294,
-            "walk_minutes": 3.7,
-            "address": "Calle Alhamar",
+            "name": "Supermercado San Fernando",
+            "brand": "",
+            "lat": 38.3436704,
+            "lon": -0.4835319,
+            "distance_meters": 279,
+            "walk_minutes": 3.5,
+            "address": "Carrer de Sant Ferran 28",
             "priority_brand": null
           },
           {
-            "name": "Family Market",
-            "brand": "",
-            "lat": 37.1689106,
-            "lon": -3.6021238,
-            "distance_meters": 318,
-            "walk_minutes": 4.0,
-            "address": "Calle Alhamar 27",
+            "name": "Suma",
+            "brand": "Suma",
+            "lat": 38.3469514,
+            "lon": -0.4843385,
+            "distance_meters": 350,
+            "walk_minutes": 4.4,
+            "address": "",
             "priority_brand": null
           }
         ],
         "gym": [],
-        "pharmacy": [
-          {
-            "name": "Farmacia Frasquet",
-            "brand": "",
-            "lat": 37.1670386,
-            "lon": -3.6041365,
-            "distance_meters": 58,
-            "walk_minutes": 0.7,
-            "address": "Camino de Ronda 41",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Isabel Azcón González De Aguilar",
-            "brand": "",
-            "lat": 37.1654208,
-            "lon": -3.6046934,
-            "distance_meters": 133,
-            "walk_minutes": 1.7,
-            "address": "Calle Doctor Alejandro Otero",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Iborra CB",
-            "brand": "",
-            "lat": 37.1676515,
-            "lon": -3.6033873,
-            "distance_meters": 141,
-            "walk_minutes": 1.8,
-            "address": "Calle Veracruz 8",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Helena Soldevila",
-            "brand": "",
-            "lat": 37.1658892,
-            "lon": -3.6017198,
-            "distance_meters": 221,
-            "walk_minutes": 2.8,
-            "address": "Calle Ribera del Violón 6",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Las Flores",
-            "brand": "",
-            "lat": 37.1679584,
-            "lon": -3.6059283,
-            "distance_meters": 229,
-            "walk_minutes": 2.9,
-            "address": "Calle Arabial 18",
-            "priority_brand": null
-          }
-        ],
-        "public_transport": [
-          {
-            "name": "Camino de Ronda 38",
-            "brand": "",
-            "lat": 37.1668503,
-            "lon": -3.603711,
-            "distance_meters": 50,
-            "walk_minutes": 0.6,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Camino de Ronda 27",
-            "brand": "",
-            "lat": 37.165996,
-            "lon": -3.6034385,
-            "distance_meters": 82,
-            "walk_minutes": 1.0,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Arabial 4",
-            "brand": "",
-            "lat": 37.1661048,
-            "lon": -3.6048641,
-            "distance_meters": 83,
-            "walk_minutes": 1.0,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Arabial 16",
-            "brand": "",
-            "lat": 37.1675519,
-            "lon": -3.6057325,
-            "distance_meters": 186,
-            "walk_minutes": 2.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Camino de Ronda 53",
-            "brand": "",
-            "lat": 37.1682413,
-            "lon": -3.6048096,
-            "distance_meters": 202,
-            "walk_minutes": 2.5,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "green_space": [
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1659236,
-            "lon": -3.6056895,
-            "distance_meters": 157,
-            "walk_minutes": 2.0,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1654938,
-            "lon": -3.6068062,
-            "distance_meters": 267,
-            "walk_minutes": 3.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1677019,
-            "lon": -3.6008566,
-            "distance_meters": 315,
-            "walk_minutes": 3.9,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1651436,
-            "lon": -3.6077025,
-            "distance_meters": 355,
-            "walk_minutes": 4.4,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1693767,
-            "lon": -3.6064932,
-            "distance_meters": 383,
-            "walk_minutes": 4.8,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
+        "pharmacy": [],
+        "public_transport": [],
+        "green_space": [],
         "restaurant": [
           {
-            "name": "Restaurante Dikken",
+            "name": "Titi gourmet",
             "brand": "",
-            "lat": 37.1653296,
-            "lon": -3.605391,
-            "distance_meters": 175,
-            "walk_minutes": 2.2,
+            "lat": 38.3456339,
+            "lon": -0.4811277,
+            "distance_meters": 50,
+            "walk_minutes": 0.6,
+            "address": "Plaça de la Santíssima Faç 8",
+            "priority_brand": null
+          },
+          {
+            "name": "Plaza 6",
+            "brand": "",
+            "lat": 38.3456239,
+            "lon": -0.4813856,
+            "distance_meters": 58,
+            "walk_minutes": 0.7,
+            "address": "Plaça de la Santíssima Faç 6",
+            "priority_brand": null
+          },
+          {
+            "name": "Casa Ibarra",
+            "brand": "",
+            "lat": 38.3453343,
+            "lon": -0.4816595,
+            "distance_meters": 59,
+            "walk_minutes": 0.7,
             "address": "",
             "priority_brand": null
           },
           {
-            "name": "La Farra",
+            "name": "Racó",
             "brand": "",
-            "lat": 37.1681844,
-            "lon": -3.6022858,
-            "distance_meters": 245,
-            "walk_minutes": 3.1,
-            "address": "Calle Pintor Zuloaga 21",
-            "priority_brand": null
-          },
-          {
-            "name": "Casa Ángeles",
-            "brand": "",
-            "lat": 37.1688488,
-            "lon": -3.6037437,
-            "distance_meters": 261,
-            "walk_minutes": 3.3,
-            "address": "Calle Alhamar 41",
-            "priority_brand": null
-          },
-          {
-            "name": "Mesón La Cabaña del Río",
-            "brand": "",
-            "lat": 37.164135,
-            "lon": -3.6047021,
-            "distance_meters": 270,
-            "walk_minutes": 3.4,
+            "lat": 38.3448396,
+            "lon": -0.4815571,
+            "distance_meters": 63,
+            "walk_minutes": 0.8,
             "address": "",
             "priority_brand": null
           },
           {
-            "name": "Kebab Alhamar",
+            "name": "La Taberna Santa Faz",
             "brand": "",
-            "lat": 37.1689121,
-            "lon": -3.6029026,
-            "distance_meters": 286,
-            "walk_minutes": 3.6,
-            "address": "Calle Alhamar",
+            "lat": 38.3454102,
+            "lon": -0.4816845,
+            "distance_meters": 64,
+            "walk_minutes": 0.8,
+            "address": "",
             "priority_brand": null
           }
         ]
       },
-      "nearest_supermarket_m": 101,
-      "nearest_supermarket_name": "Alcampo",
-      "nearest_supermarket_walk_min": 1.3,
+      "nearest_supermarket_m": 134,
+      "nearest_supermarket_name": "Spar",
+      "nearest_supermarket_walk_min": 1.7,
       "nearest_gym_m": null,
       "nearest_gym_name": null,
       "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": 58,
-      "nearest_pharmacy_name": "Farmacia Frasquet",
-      "nearest_pharmacy_walk_min": 0.7,
-      "nearest_public_transport_m": 50,
-      "nearest_public_transport_name": "Camino de Ronda 38",
-      "nearest_public_transport_walk_min": 0.6,
-      "nearest_green_space_m": 157,
-      "nearest_green_space_name": "Sem nome",
-      "nearest_green_space_walk_min": 2.0,
-      "nearest_restaurant_m": 175,
-      "nearest_restaurant_name": "Restaurante Dikken",
-      "nearest_restaurant_walk_min": 2.2,
+      "nearest_pharmacy_m": null,
+      "nearest_pharmacy_name": null,
+      "nearest_pharmacy_walk_min": null,
+      "nearest_public_transport_m": null,
+      "nearest_public_transport_name": null,
+      "nearest_public_transport_walk_min": null,
+      "nearest_green_space_m": null,
+      "nearest_green_space_name": null,
+      "nearest_green_space_walk_min": null,
+      "nearest_restaurant_m": 50,
+      "nearest_restaurant_name": "Titi gourmet",
+      "nearest_restaurant_walk_min": 0.6,
       "scores": {
-        "price": 0,
+        "price": 23.7,
         "supermarket": 25,
         "gym": 0,
-        "other_pois": 15,
+        "other_pois": 0,
         "priority_brands": 2.5,
-        "penalty": 0,
-        "total": 42.5
+        "penalty": -10,
+        "total": 41.2
       },
       "grade": "C — OK",
-      "alerts": []
+      "alerts": [
+        "📍 Localização imprecisa"
+      ]
     },
     {
       "source": "habitaclia",
@@ -2087,6 +2558,338 @@
       "alerts": [
         "📍 Localização imprecisa"
       ]
+    },
+    {
+      "source": "pisos.com",
+      "city": "granada",
+      "title": "Piso en Realejo",
+      "url": "https://www.pisos.com/alquilar/piso-realejo-69213641667_106100/",
+      "price": 800,
+      "location": "Realejo (Granada Capital)",
+      "location_raw": "Realejo (Granada Capital)",
+      "rooms": 2,
+      "m2": null,
+      "raw_details": "1 /15 nuevo top oportunidad 800 € /mes piso en realejo realejo (granada capital) 2 habs. 1 baño 80 m² 2ª planta apartamento duplex amueblado de 2 dormitorios, salón y cocina en planta baja y 2 dormitorios y el baño en planta alta.\nbomba de ai... llamar contactar avísame si baja whatsapp",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Realejo (Granada Capital)",
+      "lat": 37.1736743,
+      "lon": -3.586021,
+      "pois": {
+        "supermarket": [
+          {
+            "name": "Covirán",
+            "brand": "Covirán",
+            "lat": 37.1732444,
+            "lon": -3.5929959,
+            "distance_meters": 620,
+            "walk_minutes": 7.7,
+            "address": "",
+            "priority_brand": "Covirán"
+          },
+          {
+            "name": "Rapid",
+            "brand": "",
+            "lat": 37.1753717,
+            "lon": -3.596225,
+            "distance_meters": 924,
+            "walk_minutes": 11.5,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "gym": [
+          {
+            "name": "Gimnasio \"Sierra Nevada\"",
+            "brand": "",
+            "lat": 37.1653782,
+            "lon": -3.5832864,
+            "distance_meters": 954,
+            "walk_minutes": 11.9,
+            "address": "Calle Trevenque 16",
+            "priority_brand": null
+          },
+          {
+            "name": "Sano",
+            "brand": "",
+            "lat": 37.1701972,
+            "lon": -3.5964234,
+            "distance_meters": 999,
+            "walk_minutes": 12.5,
+            "address": "",
+            "priority_brand": "Sano"
+          },
+          {
+            "name": "Inbo Pilates",
+            "brand": "",
+            "lat": 37.1664781,
+            "lon": -3.5956561,
+            "distance_meters": 1170,
+            "walk_minutes": 14.6,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Move It Center",
+            "brand": "",
+            "lat": 37.1661067,
+            "lon": -3.596288,
+            "distance_meters": 1239,
+            "walk_minutes": 15.5,
+            "address": "Calle Sos del Rey Católico 5",
+            "priority_brand": null
+          },
+          {
+            "name": "Selected Trainers",
+            "brand": "",
+            "lat": 37.1648371,
+            "lon": -3.5950929,
+            "distance_meters": 1270,
+            "walk_minutes": 15.9,
+            "address": "Avenida Pablo Picasso 27",
+            "priority_brand": null
+          }
+        ],
+        "pharmacy": [
+          {
+            "name": "Farmacia San Cecilio",
+            "brand": "",
+            "lat": 37.1725525,
+            "lon": -3.5924806,
+            "distance_meters": 586,
+            "walk_minutes": 7.3,
+            "address": "Calle Molinos 32",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Realejo 2",
+            "brand": "",
+            "lat": 37.1735252,
+            "lon": -3.5939451,
+            "distance_meters": 702,
+            "walk_minutes": 8.8,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Núñez Terrón",
+            "brand": "",
+            "lat": 37.1661095,
+            "lon": -3.5843874,
+            "distance_meters": 854,
+            "walk_minutes": 10.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Farmacia Eloína Pérez de Andrade",
+            "brand": "",
+            "lat": 37.1740751,
+            "lon": -3.5962074,
+            "distance_meters": 904,
+            "walk_minutes": 11.3,
+            "address": "Calle Jesús y María 9",
+            "priority_brand": null
+          },
+          {
+            "name": "Pharmacia Plaza Nueva",
+            "brand": "",
+            "lat": 37.1769748,
+            "lon": -3.5961845,
+            "distance_meters": 972,
+            "walk_minutes": 12.2,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "public_transport": [
+          {
+            "name": "Paseo del Generalife 4",
+            "brand": "",
+            "lat": 37.1741364,
+            "lon": -3.5869268,
+            "distance_meters": 95,
+            "walk_minutes": 1.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Alhambra Generalife - Taquillas",
+            "brand": "",
+            "lat": 37.1743068,
+            "lon": -3.5850002,
+            "distance_meters": 115,
+            "walk_minutes": 1.4,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Alhambra - Generalife 2",
+            "brand": "",
+            "lat": 37.1743716,
+            "lon": -3.5850135,
+            "distance_meters": 118,
+            "walk_minutes": 1.5,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Paseo de la Sabica 38 - Parque Alixares",
+            "brand": "",
+            "lat": 37.1730056,
+            "lon": -3.5833497,
+            "distance_meters": 248,
+            "walk_minutes": 3.1,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Camino Nuevo del Cementerio",
+            "brand": "",
+            "lat": 37.1725794,
+            "lon": -3.5886944,
+            "distance_meters": 266,
+            "walk_minutes": 3.3,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "green_space": [
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1741945,
+            "lon": -3.5838915,
+            "distance_meters": 197,
+            "walk_minutes": 2.5,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Plaza Campo del Príncipe",
+            "brand": "",
+            "lat": 37.17302,
+            "lon": -3.5920786,
+            "distance_meters": 542,
+            "walk_minutes": 6.8,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Parque de las Palmas",
+            "brand": "",
+            "lat": 37.1683793,
+            "lon": -3.5874836,
+            "distance_meters": 603,
+            "walk_minutes": 7.5,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Placeta del Rey Chico",
+            "brand": "",
+            "lat": 37.1788361,
+            "lon": -3.588496,
+            "distance_meters": 614,
+            "walk_minutes": 7.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 37.1687187,
+            "lon": -3.5907658,
+            "distance_meters": 693,
+            "walk_minutes": 8.7,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "restaurant": [
+          {
+            "name": "Jardines Alberto",
+            "brand": "",
+            "lat": 37.1741332,
+            "lon": -3.5851041,
+            "distance_meters": 96,
+            "walk_minutes": 1.2,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Mimbre",
+            "brand": "",
+            "lat": 37.1744449,
+            "lon": -3.5849759,
+            "distance_meters": 126,
+            "walk_minutes": 1.6,
+            "address": "Paseo del Generalife 18",
+            "priority_brand": null
+          },
+          {
+            "name": "Restaurante Arrayán del Generalife",
+            "brand": "",
+            "lat": 37.173654,
+            "lon": -3.5842082,
+            "distance_meters": 161,
+            "walk_minutes": 2.0,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Hotel América",
+            "brand": "",
+            "lat": 37.1760194,
+            "lon": -3.5884348,
+            "distance_meters": 337,
+            "walk_minutes": 4.2,
+            "address": "Calle Real de la Alhambra 53",
+            "priority_brand": null
+          },
+          {
+            "name": "Balcón de Granada (Casa Paco)",
+            "brand": "",
+            "lat": 37.1700761,
+            "lon": -3.5851748,
+            "distance_meters": 407,
+            "walk_minutes": 5.1,
+            "address": "",
+            "priority_brand": null
+          }
+        ]
+      },
+      "nearest_supermarket_m": 620,
+      "nearest_supermarket_name": "Covirán",
+      "nearest_supermarket_walk_min": 7.7,
+      "nearest_gym_m": 954,
+      "nearest_gym_name": "Gimnasio \"Sierra Nevada\"",
+      "nearest_gym_walk_min": 11.9,
+      "nearest_pharmacy_m": 586,
+      "nearest_pharmacy_name": "Farmacia San Cecilio",
+      "nearest_pharmacy_walk_min": 7.3,
+      "nearest_public_transport_m": 95,
+      "nearest_public_transport_name": "Paseo del Generalife 4",
+      "nearest_public_transport_walk_min": 1.2,
+      "nearest_green_space_m": 197,
+      "nearest_green_space_name": "Sem nome",
+      "nearest_green_space_walk_min": 2.5,
+      "nearest_restaurant_m": 96,
+      "nearest_restaurant_name": "Jardines Alberto",
+      "nearest_restaurant_walk_min": 1.2,
+      "scores": {
+        "price": 0,
+        "supermarket": 12.5,
+        "gym": 10.0,
+        "other_pois": 12.5,
+        "priority_brands": 5.0,
+        "penalty": 0,
+        "total": 40.0
+      },
+      "grade": "C — OK",
+      "alerts": []
     },
     {
       "source": "habitaclia",
@@ -2259,6 +3062,166 @@
       "rooms": null,
       "m2": null,
       "raw_details": "1/30 1.250 €/mes piso con terraza en alquiler en juan caturla gosálvez san blas, alicante / alacant 80 m² 2 hab. 2 baños",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": false,
+      "_geocoded_from": "fallback:city_center",
+      "lat": 38.3452,
+      "lon": -0.481,
+      "pois": {
+        "supermarket": [
+          {
+            "name": "Spar",
+            "brand": "Spar",
+            "lat": 38.3451037,
+            "lon": -0.4794691,
+            "distance_meters": 134,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Carrefour City",
+            "brand": "",
+            "lat": 38.3448914,
+            "lon": -0.4837271,
+            "distance_meters": 240,
+            "walk_minutes": 3.0,
+            "address": "",
+            "priority_brand": "Carrefour"
+          },
+          {
+            "name": "Udaco",
+            "brand": "",
+            "lat": 38.3459736,
+            "lon": -0.4839068,
+            "distance_meters": 268,
+            "walk_minutes": 3.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Supermercado San Fernando",
+            "brand": "",
+            "lat": 38.3436704,
+            "lon": -0.4835319,
+            "distance_meters": 279,
+            "walk_minutes": 3.5,
+            "address": "Carrer de Sant Ferran 28",
+            "priority_brand": null
+          },
+          {
+            "name": "Suma",
+            "brand": "Suma",
+            "lat": 38.3469514,
+            "lon": -0.4843385,
+            "distance_meters": 350,
+            "walk_minutes": 4.4,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "gym": [],
+        "pharmacy": [],
+        "public_transport": [],
+        "green_space": [],
+        "restaurant": [
+          {
+            "name": "Titi gourmet",
+            "brand": "",
+            "lat": 38.3456339,
+            "lon": -0.4811277,
+            "distance_meters": 50,
+            "walk_minutes": 0.6,
+            "address": "Plaça de la Santíssima Faç 8",
+            "priority_brand": null
+          },
+          {
+            "name": "Plaza 6",
+            "brand": "",
+            "lat": 38.3456239,
+            "lon": -0.4813856,
+            "distance_meters": 58,
+            "walk_minutes": 0.7,
+            "address": "Plaça de la Santíssima Faç 6",
+            "priority_brand": null
+          },
+          {
+            "name": "Casa Ibarra",
+            "brand": "",
+            "lat": 38.3453343,
+            "lon": -0.4816595,
+            "distance_meters": 59,
+            "walk_minutes": 0.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Racó",
+            "brand": "",
+            "lat": 38.3448396,
+            "lon": -0.4815571,
+            "distance_meters": 63,
+            "walk_minutes": 0.8,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Taberna Santa Faz",
+            "brand": "",
+            "lat": 38.3454102,
+            "lon": -0.4816845,
+            "distance_meters": 64,
+            "walk_minutes": 0.8,
+            "address": "",
+            "priority_brand": null
+          }
+        ]
+      },
+      "nearest_supermarket_m": 134,
+      "nearest_supermarket_name": "Spar",
+      "nearest_supermarket_walk_min": 1.7,
+      "nearest_gym_m": null,
+      "nearest_gym_name": null,
+      "nearest_gym_walk_min": null,
+      "nearest_pharmacy_m": null,
+      "nearest_pharmacy_name": null,
+      "nearest_pharmacy_walk_min": null,
+      "nearest_public_transport_m": null,
+      "nearest_public_transport_name": null,
+      "nearest_public_transport_walk_min": null,
+      "nearest_green_space_m": null,
+      "nearest_green_space_name": null,
+      "nearest_green_space_walk_min": null,
+      "nearest_restaurant_m": 50,
+      "nearest_restaurant_name": "Titi gourmet",
+      "nearest_restaurant_walk_min": 0.6,
+      "scores": {
+        "price": 22.1,
+        "supermarket": 25,
+        "gym": 0,
+        "other_pois": 0,
+        "priority_brands": 2.5,
+        "penalty": -10,
+        "total": 39.6
+      },
+      "grade": "C — OK",
+      "alerts": [
+        "📍 Localização imprecisa"
+      ]
+    },
+    {
+      "source": "habitaclia",
+      "city": "alicante",
+      "title": "Piso con balcón en alquiler en San Blas",
+      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/san-blas/alicante-alacant/76a7d347-3603-4035-8715-942663e11510/d",
+      "price": 250,
+      "location": "",
+      "location_raw": "",
+      "rooms": null,
+      "m2": null,
+      "raw_details": "1/36 1.250 €/mes piso con balcón en alquiler en san blas alicante / alacant, alicante 81 m² 2 hab. 2 baños 2º",
       "kitchen_type": "unknown",
       "has_cooktop_only": false,
       "is_seasonal": false,
@@ -3209,626 +4172,164 @@
       ]
     },
     {
-      "source": "pisos.com",
-      "city": "granada",
-      "title": "Apartamento en calle Gran Vía de Colón",
-      "url": "https://www.pisos.com/alquilar/apartamento-granada_capital_centro_catedral18001-67587167970_501309/",
-      "price": 750,
-      "location": "Centro-Catedral (Granada Capital)",
-      "location_raw": "Centro-Catedral (Granada Capital)",
-      "rooms": 1,
+      "source": "habitaclia",
+      "city": "alicante",
+      "title": "Adosado con terraza en alquiler en Polin Laporta",
+      "url": "https://www.habitaclia.com/alquiler/casa-adosada/polin-laporta/playa-de-san-juan-el-cabo-de-las-huertas/alicante-alacant/9e336e4f-6453-4202-b063-1a65be0d16cd/d",
+      "price": 350,
+      "location": "",
+      "location_raw": "",
+      "rooms": null,
       "m2": null,
-      "raw_details": "1 /11 premium 750 € /mes apartamento en calle gran vía de colón centro-catedral (granada capital) 1 hab. 1 baño 65 m² 4ª planta muy luminoso y tranquilo apartamento de 1 dormitorio totalmente amueblado y equipado que consta de un amplio salón, cocina indepen... llamar contactar avísame si baja whats",
+      "raw_details": "1/43 2.350 €/mes adosado con terraza en alquiler en polin laporta playa de san juan - el cabo de las huertas, alicante / alacant 240 m² 4 hab. 3 baños",
       "kitchen_type": "unknown",
       "has_cooktop_only": false,
       "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Centro-Catedral (Granada Capital)",
-      "lat": 37.1750402,
-      "lon": -3.5906528,
+      "_geocoded": false,
+      "_geocoded_from": "fallback:city_center",
+      "lat": 38.3452,
+      "lon": -0.481,
       "pois": {
         "supermarket": [
           {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1732444,
-            "lon": -3.5929959,
-            "distance_meters": 288,
-            "walk_minutes": 3.6,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Rapid",
-            "brand": "",
-            "lat": 37.1753717,
-            "lon": -3.596225,
-            "distance_meters": 495,
-            "walk_minutes": 6.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1785817,
-            "lon": -3.5981683,
-            "distance_meters": 774,
-            "walk_minutes": 9.7,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1825762,
-            "lon": -3.5928839,
-            "distance_meters": 861,
-            "walk_minutes": 10.8,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Mercadona",
-            "brand": "Mercadona",
-            "lat": 37.1685222,
-            "lon": -3.5967706,
-            "distance_meters": 905,
-            "walk_minutes": 11.3,
-            "address": "",
-            "priority_brand": "Mercadona"
-          }
-        ],
-        "gym": [],
-        "pharmacy": [
-          {
-            "name": "Farmacia San Cecilio",
-            "brand": "",
-            "lat": 37.1725525,
-            "lon": -3.5924806,
-            "distance_meters": 321,
-            "walk_minutes": 4.0,
-            "address": "Calle Molinos 32",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Realejo 2",
-            "brand": "",
-            "lat": 37.1735252,
-            "lon": -3.5939451,
-            "distance_meters": 337,
-            "walk_minutes": 4.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Eloína Pérez de Andrade",
-            "brand": "",
-            "lat": 37.1740751,
-            "lon": -3.5962074,
-            "distance_meters": 504,
-            "walk_minutes": 6.3,
-            "address": "Calle Jesús y María 9",
-            "priority_brand": null
-          },
-          {
-            "name": "Pharmacia Plaza Nueva",
-            "brand": "",
-            "lat": 37.1769748,
-            "lon": -3.5961845,
-            "distance_meters": 535,
-            "walk_minutes": 6.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Olivares",
-            "brand": "",
-            "lat": 37.1762383,
-            "lon": -3.5966083,
-            "distance_meters": 544,
-            "walk_minutes": 6.8,
-            "address": "Calle Reyes Católicos 48",
-            "priority_brand": null
-          }
-        ],
-        "public_transport": [
-          {
-            "name": "Alhambra - Puerta de la Justicia",
-            "brand": "",
-            "lat": 37.1756837,
-            "lon": -3.5898221,
-            "distance_meters": 103,
-            "walk_minutes": 1.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Puerta de la Justicia",
-            "brand": "",
-            "lat": 37.1756906,
-            "lon": -3.5898317,
-            "distance_meters": 103,
-            "walk_minutes": 1.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Arquitecto García Paredes - Frente a 4",
-            "brand": "",
-            "lat": 37.1743464,
-            "lon": -3.5898539,
-            "distance_meters": 105,
-            "walk_minutes": 1.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Hotel Alhambra Palace",
-            "brand": "",
-            "lat": 37.1743646,
-            "lon": -3.5893981,
+            "name": "Spar",
+            "brand": "Spar",
+            "lat": 38.3451037,
+            "lon": -0.4794691,
             "distance_meters": 134,
             "walk_minutes": 1.7,
             "address": "",
             "priority_brand": null
           },
           {
-            "name": "Auditorio Manuel de Falla - Carmen de los Mártires",
+            "name": "Carrefour City",
             "brand": "",
-            "lat": 37.1743526,
-            "lon": -3.5893609,
-            "distance_meters": 138,
-            "walk_minutes": 1.7,
+            "lat": 38.3448914,
+            "lon": -0.4837271,
+            "distance_meters": 240,
+            "walk_minutes": 3.0,
             "address": "",
-            "priority_brand": null
-          }
-        ],
-        "green_space": [
-          {
-            "name": "Plaza Campo del Príncipe",
-            "brand": "",
-            "lat": 37.17302,
-            "lon": -3.5920786,
-            "distance_meters": 258,
-            "walk_minutes": 3.2,
-            "address": "",
-            "priority_brand": null
+            "priority_brand": "Carrefour"
           },
           {
-            "name": "Placeta del Rey Chico",
+            "name": "Udaco",
             "brand": "",
-            "lat": 37.1788361,
-            "lon": -3.588496,
-            "distance_meters": 463,
-            "walk_minutes": 5.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Parque del Cuarto Real de Santo Domingo",
-            "brand": "",
-            "lat": 37.171623,
-            "lon": -3.5943219,
-            "distance_meters": 500,
-            "walk_minutes": 6.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1741945,
-            "lon": -3.5838915,
-            "distance_meters": 606,
-            "walk_minutes": 7.6,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.169582,
-            "lon": -3.5927109,
-            "distance_meters": 634,
-            "walk_minutes": 7.9,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "restaurant": [
-          {
-            "name": "Hotel América",
-            "brand": "",
-            "lat": 37.1760194,
-            "lon": -3.5884348,
-            "distance_meters": 225,
-            "walk_minutes": 2.8,
-            "address": "Calle Real de la Alhambra 53",
-            "priority_brand": null
-          },
-          {
-            "name": "Carmen de San Miguel",
-            "brand": "",
-            "lat": 37.1751964,
-            "lon": -3.5932736,
-            "distance_meters": 233,
-            "walk_minutes": 2.9,
-            "address": "Calle Torres Bermejas 3",
-            "priority_brand": null
-          },
-          {
-            "name": "El Jergón",
-            "brand": "",
-            "lat": 37.173737,
-            "lon": -3.5931273,
-            "distance_meters": 263,
+            "lat": 38.3459736,
+            "lon": -0.4839068,
+            "distance_meters": 268,
             "walk_minutes": 3.3,
-            "address": "Cuesta del Realejo 10",
+            "address": "",
             "priority_brand": null
           },
           {
-            "name": "Sem nome",
+            "name": "Supermercado San Fernando",
             "brand": "",
-            "lat": 37.1737209,
-            "lon": -3.5931998,
-            "distance_meters": 269,
-            "walk_minutes": 3.4,
-            "address": "",
+            "lat": 38.3436704,
+            "lon": -0.4835319,
+            "distance_meters": 279,
+            "walk_minutes": 3.5,
+            "address": "Carrer de Sant Ferran 28",
             "priority_brand": null
           },
           {
-            "name": "Meson Tabarka",
-            "brand": "",
-            "lat": 37.1729604,
-            "lon": -3.592523,
-            "distance_meters": 284,
-            "walk_minutes": 3.6,
+            "name": "Suma",
+            "brand": "Suma",
+            "lat": 38.3469514,
+            "lon": -0.4843385,
+            "distance_meters": 350,
+            "walk_minutes": 4.4,
             "address": "",
             "priority_brand": null
-          }
-        ]
-      },
-      "nearest_supermarket_m": 288,
-      "nearest_supermarket_name": "Covirán",
-      "nearest_supermarket_walk_min": 3.6,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": 321,
-      "nearest_pharmacy_name": "Farmacia San Cecilio",
-      "nearest_pharmacy_walk_min": 4.0,
-      "nearest_public_transport_m": 103,
-      "nearest_public_transport_name": "Alhambra - Puerta de la Justicia",
-      "nearest_public_transport_walk_min": 1.3,
-      "nearest_green_space_m": 258,
-      "nearest_green_space_name": "Plaza Campo del Príncipe",
-      "nearest_green_space_walk_min": 3.2,
-      "nearest_restaurant_m": 225,
-      "nearest_restaurant_name": "Hotel América",
-      "nearest_restaurant_walk_min": 2.8,
-      "scores": {
-        "price": 0,
-        "supermarket": 18.8,
-        "gym": 0,
-        "other_pois": 13.8,
-        "priority_brands": 5.0,
-        "penalty": 0,
-        "total": 37.5
-      },
-      "grade": "C — OK",
-      "alerts": []
-    },
-    {
-      "source": "pisos.com",
-      "city": "granada",
-      "title": "Piso en calle San Juan de Dios",
-      "url": "https://www.pisos.com/alquilar/piso-granada_capital_centro_catedral18001-67547247536_501309/",
-      "price": 850,
-      "location": "Centro-Catedral (Granada Capital)",
-      "location_raw": "Centro-Catedral (Granada Capital)",
-      "rooms": 2,
-      "m2": null,
-      "raw_details": "1 /16 premium 850 € /mes piso en calle san juan de dios centro-catedral (granada capital) 2 habs. 1 baño 75 m² 5ª planta muy luminoso y tranquilo apartamento en planta alta de 2 dormitorios, salón, cocina independiente y 1 baño. totalmente amueblado y... llamar contactar avísame si baja whatsapp",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Centro-Catedral (Granada Capital)",
-      "lat": 37.1750402,
-      "lon": -3.5906528,
-      "pois": {
-        "supermarket": [
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1732444,
-            "lon": -3.5929959,
-            "distance_meters": 288,
-            "walk_minutes": 3.6,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Rapid",
-            "brand": "",
-            "lat": 37.1753717,
-            "lon": -3.596225,
-            "distance_meters": 495,
-            "walk_minutes": 6.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1785817,
-            "lon": -3.5981683,
-            "distance_meters": 774,
-            "walk_minutes": 9.7,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1825762,
-            "lon": -3.5928839,
-            "distance_meters": 861,
-            "walk_minutes": 10.8,
-            "address": "",
-            "priority_brand": "Covirán"
-          },
-          {
-            "name": "Mercadona",
-            "brand": "Mercadona",
-            "lat": 37.1685222,
-            "lon": -3.5967706,
-            "distance_meters": 905,
-            "walk_minutes": 11.3,
-            "address": "",
-            "priority_brand": "Mercadona"
           }
         ],
         "gym": [],
-        "pharmacy": [
-          {
-            "name": "Farmacia San Cecilio",
-            "brand": "",
-            "lat": 37.1725525,
-            "lon": -3.5924806,
-            "distance_meters": 321,
-            "walk_minutes": 4.0,
-            "address": "Calle Molinos 32",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Realejo 2",
-            "brand": "",
-            "lat": 37.1735252,
-            "lon": -3.5939451,
-            "distance_meters": 337,
-            "walk_minutes": 4.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Eloína Pérez de Andrade",
-            "brand": "",
-            "lat": 37.1740751,
-            "lon": -3.5962074,
-            "distance_meters": 504,
-            "walk_minutes": 6.3,
-            "address": "Calle Jesús y María 9",
-            "priority_brand": null
-          },
-          {
-            "name": "Pharmacia Plaza Nueva",
-            "brand": "",
-            "lat": 37.1769748,
-            "lon": -3.5961845,
-            "distance_meters": 535,
-            "walk_minutes": 6.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Olivares",
-            "brand": "",
-            "lat": 37.1762383,
-            "lon": -3.5966083,
-            "distance_meters": 544,
-            "walk_minutes": 6.8,
-            "address": "Calle Reyes Católicos 48",
-            "priority_brand": null
-          }
-        ],
-        "public_transport": [
-          {
-            "name": "Alhambra - Puerta de la Justicia",
-            "brand": "",
-            "lat": 37.1756837,
-            "lon": -3.5898221,
-            "distance_meters": 103,
-            "walk_minutes": 1.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Puerta de la Justicia",
-            "brand": "",
-            "lat": 37.1756906,
-            "lon": -3.5898317,
-            "distance_meters": 103,
-            "walk_minutes": 1.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Arquitecto García Paredes - Frente a 4",
-            "brand": "",
-            "lat": 37.1743464,
-            "lon": -3.5898539,
-            "distance_meters": 105,
-            "walk_minutes": 1.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Hotel Alhambra Palace",
-            "brand": "",
-            "lat": 37.1743646,
-            "lon": -3.5893981,
-            "distance_meters": 134,
-            "walk_minutes": 1.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Auditorio Manuel de Falla - Carmen de los Mártires",
-            "brand": "",
-            "lat": 37.1743526,
-            "lon": -3.5893609,
-            "distance_meters": 138,
-            "walk_minutes": 1.7,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "green_space": [
-          {
-            "name": "Plaza Campo del Príncipe",
-            "brand": "",
-            "lat": 37.17302,
-            "lon": -3.5920786,
-            "distance_meters": 258,
-            "walk_minutes": 3.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Placeta del Rey Chico",
-            "brand": "",
-            "lat": 37.1788361,
-            "lon": -3.588496,
-            "distance_meters": 463,
-            "walk_minutes": 5.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Parque del Cuarto Real de Santo Domingo",
-            "brand": "",
-            "lat": 37.171623,
-            "lon": -3.5943219,
-            "distance_meters": 500,
-            "walk_minutes": 6.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1741945,
-            "lon": -3.5838915,
-            "distance_meters": 606,
-            "walk_minutes": 7.6,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.169582,
-            "lon": -3.5927109,
-            "distance_meters": 634,
-            "walk_minutes": 7.9,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
+        "pharmacy": [],
+        "public_transport": [],
+        "green_space": [],
         "restaurant": [
           {
-            "name": "Hotel América",
+            "name": "Titi gourmet",
             "brand": "",
-            "lat": 37.1760194,
-            "lon": -3.5884348,
-            "distance_meters": 225,
-            "walk_minutes": 2.8,
-            "address": "Calle Real de la Alhambra 53",
+            "lat": 38.3456339,
+            "lon": -0.4811277,
+            "distance_meters": 50,
+            "walk_minutes": 0.6,
+            "address": "Plaça de la Santíssima Faç 8",
             "priority_brand": null
           },
           {
-            "name": "Carmen de San Miguel",
+            "name": "Plaza 6",
             "brand": "",
-            "lat": 37.1751964,
-            "lon": -3.5932736,
-            "distance_meters": 233,
-            "walk_minutes": 2.9,
-            "address": "Calle Torres Bermejas 3",
+            "lat": 38.3456239,
+            "lon": -0.4813856,
+            "distance_meters": 58,
+            "walk_minutes": 0.7,
+            "address": "Plaça de la Santíssima Faç 6",
             "priority_brand": null
           },
           {
-            "name": "El Jergón",
+            "name": "Casa Ibarra",
             "brand": "",
-            "lat": 37.173737,
-            "lon": -3.5931273,
-            "distance_meters": 263,
-            "walk_minutes": 3.3,
-            "address": "Cuesta del Realejo 10",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1737209,
-            "lon": -3.5931998,
-            "distance_meters": 269,
-            "walk_minutes": 3.4,
+            "lat": 38.3453343,
+            "lon": -0.4816595,
+            "distance_meters": 59,
+            "walk_minutes": 0.7,
             "address": "",
             "priority_brand": null
           },
           {
-            "name": "Meson Tabarka",
+            "name": "Racó",
             "brand": "",
-            "lat": 37.1729604,
-            "lon": -3.592523,
-            "distance_meters": 284,
-            "walk_minutes": 3.6,
+            "lat": 38.3448396,
+            "lon": -0.4815571,
+            "distance_meters": 63,
+            "walk_minutes": 0.8,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Taberna Santa Faz",
+            "brand": "",
+            "lat": 38.3454102,
+            "lon": -0.4816845,
+            "distance_meters": 64,
+            "walk_minutes": 0.8,
             "address": "",
             "priority_brand": null
           }
         ]
       },
-      "nearest_supermarket_m": 288,
-      "nearest_supermarket_name": "Covirán",
-      "nearest_supermarket_walk_min": 3.6,
+      "nearest_supermarket_m": 134,
+      "nearest_supermarket_name": "Spar",
+      "nearest_supermarket_walk_min": 1.7,
       "nearest_gym_m": null,
       "nearest_gym_name": null,
       "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": 321,
-      "nearest_pharmacy_name": "Farmacia San Cecilio",
-      "nearest_pharmacy_walk_min": 4.0,
-      "nearest_public_transport_m": 103,
-      "nearest_public_transport_name": "Alhambra - Puerta de la Justicia",
-      "nearest_public_transport_walk_min": 1.3,
-      "nearest_green_space_m": 258,
-      "nearest_green_space_name": "Plaza Campo del Príncipe",
-      "nearest_green_space_walk_min": 3.2,
-      "nearest_restaurant_m": 225,
-      "nearest_restaurant_name": "Hotel América",
-      "nearest_restaurant_walk_min": 2.8,
+      "nearest_pharmacy_m": null,
+      "nearest_pharmacy_name": null,
+      "nearest_pharmacy_walk_min": null,
+      "nearest_public_transport_m": null,
+      "nearest_public_transport_name": null,
+      "nearest_public_transport_walk_min": null,
+      "nearest_green_space_m": null,
+      "nearest_green_space_name": null,
+      "nearest_green_space_walk_min": null,
+      "nearest_restaurant_m": 50,
+      "nearest_restaurant_name": "Titi gourmet",
+      "nearest_restaurant_walk_min": 0.6,
       "scores": {
-        "price": 0,
-        "supermarket": 18.8,
+        "price": 18.9,
+        "supermarket": 25,
         "gym": 0,
-        "other_pois": 13.8,
-        "priority_brands": 5.0,
-        "penalty": 0,
-        "total": 37.5
+        "other_pois": 0,
+        "priority_brands": 2.5,
+        "penalty": -10,
+        "total": 36.4
       },
       "grade": "C — OK",
-      "alerts": []
+      "alerts": [
+        "📍 Localização imprecisa"
+      ]
     },
     {
       "source": "habitaclia",
@@ -3989,6 +4490,195 @@
       "alerts": [
         "📍 Localização imprecisa"
       ]
+    },
+    {
+      "source": "habitaclia",
+      "city": "alicante",
+      "title": "Piso con terraza en alquiler en Calle Deportista Pitu Perramón",
+      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-deportista-pitu-perramon/san-blas/alicante-alacant/c4ae55ce-ee14-42e5-a0cd-20fced96131a/d",
+      "price": 200,
+      "location": "",
+      "location_raw": "",
+      "rooms": null,
+      "m2": null,
+      "raw_details": "1/26 1.200 €/mes piso con terraza en alquiler en calle deportista pitu perramón san blas, alicante / alacant 55 m² 1 hab. 1 baños 3º",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Piso con terraza en alquiler en Calle Deportista Pitu Perram",
+      "lat": 38.360193,
+      "lon": -0.5016057,
+      "pois": {
+        "supermarket": [],
+        "gym": [
+          {
+            "name": "Entrena con Sentido",
+            "brand": "",
+            "lat": 38.3471585,
+            "lon": -0.5030559,
+            "distance_meters": 1455,
+            "walk_minutes": 18.2,
+            "address": "Carrer de Sant Doménec 2",
+            "priority_brand": null
+          },
+          {
+            "name": "Gimnasio Colseum",
+            "brand": "",
+            "lat": 38.3485864,
+            "lon": -0.4935898,
+            "distance_meters": 1468,
+            "walk_minutes": 18.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Atlas",
+            "brand": "",
+            "lat": 38.3494601,
+            "lon": -0.4907193,
+            "distance_meters": 1525,
+            "walk_minutes": 19.1,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "pharmacy": [
+          {
+            "name": "López Mélida",
+            "brand": "",
+            "lat": 38.362557,
+            "lon": -0.4953139,
+            "distance_meters": 608,
+            "walk_minutes": 7.6,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 38.3613911,
+            "lon": -0.4941307,
+            "distance_meters": 665,
+            "walk_minutes": 8.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Montiel Alonso",
+            "brand": "",
+            "lat": 38.3667646,
+            "lon": -0.5061739,
+            "distance_meters": 832,
+            "walk_minutes": 10.4,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 38.3657276,
+            "lon": -0.4947451,
+            "distance_meters": 858,
+            "walk_minutes": 10.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Sem nome",
+            "brand": "",
+            "lat": 38.3520334,
+            "lon": -0.4977116,
+            "distance_meters": 969,
+            "walk_minutes": 12.1,
+            "address": "Avinguda del Doctor Rico 7",
+            "priority_brand": null
+          }
+        ],
+        "public_transport": [
+          {
+            "name": "IES 8 de Marzo",
+            "brand": "",
+            "lat": 38.3608491,
+            "lon": -0.5026364,
+            "distance_meters": 116,
+            "walk_minutes": 1.4,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Nucía-Legazpi",
+            "brand": "",
+            "lat": 38.3612542,
+            "lon": -0.5019929,
+            "distance_meters": 123,
+            "walk_minutes": 1.5,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Nucía-Legazpi",
+            "brand": "",
+            "lat": 38.361382,
+            "lon": -0.5015671,
+            "distance_meters": 132,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "IES 8 de Marzo",
+            "brand": "",
+            "lat": 38.3608698,
+            "lon": -0.502901,
+            "distance_meters": 136,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Calle Blas De Lezo - I.E.S. 8 De Marzo",
+            "brand": "",
+            "lat": 38.3615741,
+            "lon": -0.5027427,
+            "distance_meters": 183,
+            "walk_minutes": 2.3,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "green_space": [],
+        "restaurant": []
+      },
+      "nearest_supermarket_m": null,
+      "nearest_supermarket_name": null,
+      "nearest_supermarket_walk_min": null,
+      "nearest_gym_m": 1455,
+      "nearest_gym_name": "Entrena con Sentido",
+      "nearest_gym_walk_min": 18.2,
+      "nearest_pharmacy_m": 608,
+      "nearest_pharmacy_name": "López Mélida",
+      "nearest_pharmacy_walk_min": 7.6,
+      "nearest_public_transport_m": 116,
+      "nearest_public_transport_name": "IES 8 de Marzo",
+      "nearest_public_transport_walk_min": 1.4,
+      "nearest_green_space_m": null,
+      "nearest_green_space_name": null,
+      "nearest_green_space_walk_min": null,
+      "nearest_restaurant_m": null,
+      "nearest_restaurant_name": null,
+      "nearest_restaurant_walk_min": null,
+      "scores": {
+        "price": 23.7,
+        "supermarket": 0,
+        "gym": 5.0,
+        "other_pois": 7.5,
+        "priority_brands": 0.0,
+        "penalty": 0,
+        "total": 36.2
+      },
+      "grade": "C — OK",
+      "alerts": []
     },
     {
       "source": "habitaclia",
@@ -5593,343 +6283,6 @@
     {
       "source": "habitaclia",
       "city": "alicante",
-      "title": "Adosado con terraza en alquiler en Calle Procuradores de los Tribunales 18",
-      "url": "https://www.habitaclia.com/alquiler/casa-adosada/calle-procuradores-de-los-tribunales-18/garbinet-vistahermosa/alicante-alacant/a660747a-8f20-48e9-98b0-1c62a9263903/d",
-      "price": 500,
-      "location": "",
-      "location_raw": "",
-      "rooms": null,
-      "m2": null,
-      "raw_details": "1/43 1 3.500 €/mes adosado con terraza en alquiler en calle procuradores de los tribunales 18 garbinet - vistahermosa, alicante / alacant 186 m² 4 hab. 3 baños",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Adosado con terraza en alquiler en Calle Procuradores de los",
-      "lat": 38.3745561,
-      "lon": -0.4588613,
-      "pois": {
-        "supermarket": [
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3690598,
-            "lon": -0.458731,
-            "distance_meters": 611,
-            "walk_minutes": 7.6,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Alcampo",
-            "brand": "Alcampo",
-            "lat": 38.3709541,
-            "lon": -0.4660362,
-            "distance_meters": 743,
-            "walk_minutes": 9.3,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "gym": [],
-        "pharmacy": [],
-        "public_transport": [],
-        "green_space": [
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3675878,
-            "lon": -0.4701801,
-            "distance_meters": 1255,
-            "walk_minutes": 15.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3661074,
-            "lon": -0.4691645,
-            "distance_meters": 1300,
-            "walk_minutes": 16.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3676421,
-            "lon": -0.470935,
-            "distance_meters": 1303,
-            "walk_minutes": 16.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3645801,
-            "lon": -0.4673207,
-            "distance_meters": 1332,
-            "walk_minutes": 16.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3866158,
-            "lon": -0.4599893,
-            "distance_meters": 1345,
-            "walk_minutes": 16.8,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "restaurant": []
-      },
-      "nearest_supermarket_m": 611,
-      "nearest_supermarket_name": "Sem nome",
-      "nearest_supermarket_walk_min": 7.6,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": null,
-      "nearest_pharmacy_name": null,
-      "nearest_pharmacy_walk_min": null,
-      "nearest_public_transport_m": null,
-      "nearest_public_transport_name": null,
-      "nearest_public_transport_walk_min": null,
-      "nearest_green_space_m": 1255,
-      "nearest_green_space_name": "Sem nome",
-      "nearest_green_space_walk_min": 15.7,
-      "nearest_restaurant_m": null,
-      "nearest_restaurant_name": null,
-      "nearest_restaurant_walk_min": null,
-      "scores": {
-        "price": 14.2,
-        "supermarket": 12.5,
-        "gym": 0,
-        "other_pois": 1.2,
-        "priority_brands": 0.0,
-        "penalty": 0,
-        "total": 28.0
-      },
-      "grade": "D — Fraco",
-      "alerts": []
-    },
-    {
-      "source": "pisos.com",
-      "city": "granada",
-      "title": "Piso en calle Santa Clotilde, 16",
-      "url": "https://www.pisos.com/alquilar/piso-camino_de_ronda-68353538513_108500/",
-      "price": 350,
-      "location": "Camino de Ronda (Distrito Ronda. Granada Capital)",
-      "location_raw": "Camino de Ronda (Distrito Ronda. Granada Capital)",
-      "rooms": 4,
-      "m2": null,
-      "raw_details": "1 /19 destacado 350 € /mes piso en calle santa clotilde, 16 camino de ronda (distrito ronda. granada capital) 4 habs. 2 baños 89 m² 2ª planta piso en alquiler por habitaciones - centro de granada. ¡oportunidad perfecta para estudiantes y profesionales! te presentamos este... llamar contactar avísame",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Piso en calle Santa Clotilde, 16",
-      "lat": 37.1808875,
-      "lon": -3.6133528,
-      "pois": {
-        "supermarket": [],
-        "gym": [],
-        "pharmacy": [
-          {
-            "name": "Farmacia Óptica Paredes",
-            "brand": "",
-            "lat": 37.1814642,
-            "lon": -3.6125216,
-            "distance_meters": 98,
-            "walk_minutes": 1.2,
-            "address": "Camino de Ronda 176",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Pablo Fernández Sánchez",
-            "brand": "",
-            "lat": 37.1797639,
-            "lon": -3.6133267,
-            "distance_meters": 125,
-            "walk_minutes": 1.6,
-            "address": "Calle Arabial 109",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia Rosa María Pérez Ávila",
-            "brand": "",
-            "lat": 37.1812239,
-            "lon": -3.6148288,
-            "distance_meters": 136,
-            "walk_minutes": 1.7,
-            "address": "Calle Artesano Molero 4",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia San Vicente",
-            "brand": "",
-            "lat": 37.1792275,
-            "lon": -3.6111546,
-            "distance_meters": 268,
-            "walk_minutes": 3.4,
-            "address": "Camino de Ronda 158",
-            "priority_brand": null
-          },
-          {
-            "name": "Farmacia La Redonda",
-            "brand": "",
-            "lat": 37.1838593,
-            "lon": -3.614365,
-            "distance_meters": 342,
-            "walk_minutes": 4.3,
-            "address": "Camino de Ronda 159",
-            "priority_brand": null
-          }
-        ],
-        "public_transport": [
-          {
-            "name": "Arabial 109",
-            "brand": "",
-            "lat": 37.1810292,
-            "lon": -3.6139827,
-            "distance_meters": 58,
-            "walk_minutes": 0.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Camino de Ronda 153",
-            "brand": "",
-            "lat": 37.181379,
-            "lon": -3.6127617,
-            "distance_meters": 76,
-            "walk_minutes": 0.9,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Camino de Ronda 172",
-            "brand": "",
-            "lat": 37.1806966,
-            "lon": -3.6121438,
-            "distance_meters": 109,
-            "walk_minutes": 1.4,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Arabial 101",
-            "brand": "",
-            "lat": 37.1794664,
-            "lon": -3.6130118,
-            "distance_meters": 161,
-            "walk_minutes": 2.0,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Camino de Ronda 184",
-            "brand": "",
-            "lat": 37.1823656,
-            "lon": -3.6131527,
-            "distance_meters": 165,
-            "walk_minutes": 2.1,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "green_space": [],
-        "restaurant": [
-          {
-            "name": "Vulcano Restaurante - Pizzería",
-            "brand": "",
-            "lat": 37.1803273,
-            "lon": -3.6124477,
-            "distance_meters": 102,
-            "walk_minutes": 1.3,
-            "address": "Calle Séneca 2",
-            "priority_brand": null
-          },
-          {
-            "name": "Mesón El Cordobés de José Peregrina",
-            "brand": "",
-            "lat": 37.1809471,
-            "lon": -3.6147491,
-            "distance_meters": 124,
-            "walk_minutes": 1.5,
-            "address": "Calle Artesano Molero 5",
-            "priority_brand": null
-          },
-          {
-            "name": "D'Carne & Fuego",
-            "brand": "",
-            "lat": 37.1817567,
-            "lon": -3.6144839,
-            "distance_meters": 139,
-            "walk_minutes": 1.7,
-            "address": "Calle Arabial 123",
-            "priority_brand": null
-          },
-          {
-            "name": "Freiduría La Flota",
-            "brand": "",
-            "lat": 37.1815655,
-            "lon": -3.6147235,
-            "distance_meters": 143,
-            "walk_minutes": 1.8,
-            "address": "Calle Pérez Galdós 9",
-            "priority_brand": null
-          },
-          {
-            "name": "Restaurante Beijing",
-            "brand": "",
-            "lat": 37.1802946,
-            "lon": -3.6118165,
-            "distance_meters": 151,
-            "walk_minutes": 1.9,
-            "address": "Camino de Ronda 166",
-            "priority_brand": null
-          }
-        ]
-      },
-      "nearest_supermarket_m": null,
-      "nearest_supermarket_name": null,
-      "nearest_supermarket_walk_min": null,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": 98,
-      "nearest_pharmacy_name": "Farmacia Óptica Paredes",
-      "nearest_pharmacy_walk_min": 1.2,
-      "nearest_public_transport_m": 58,
-      "nearest_public_transport_name": "Arabial 109",
-      "nearest_public_transport_walk_min": 0.7,
-      "nearest_green_space_m": null,
-      "nearest_green_space_name": null,
-      "nearest_green_space_walk_min": null,
-      "nearest_restaurant_m": 102,
-      "nearest_restaurant_name": "Vulcano Restaurante - Pizzería",
-      "nearest_restaurant_walk_min": 1.3,
-      "scores": {
-        "price": 16.0,
-        "supermarket": 0,
-        "gym": 0,
-        "other_pois": 10,
-        "priority_brands": 0.0,
-        "penalty": 0,
-        "total": 26.0
-      },
-      "grade": "D — Fraco",
-      "alerts": []
-    },
-    {
-      "source": "habitaclia",
-      "city": "alicante",
       "title": "Piso con terraza en alquiler en Oscar Espla",
       "url": "https://www.habitaclia.com/alquiler/planta-intermedia/oscar-espla/centro/alicante-alacant/f307b1d6-cd6b-4709-962e-b9a2979b3f02/d",
       "price": 700,
@@ -6410,62 +6763,6 @@
     {
       "source": "habitaclia",
       "city": "alicante",
-      "title": "Piso con terraza en alquiler en Calle Deportista Pitu Perramón",
-      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-deportista-pitu-perramon/san-blas/alicante-alacant/c4ae55ce-ee14-42e5-a0cd-20fced96131a/d",
-      "price": 200,
-      "location": "",
-      "location_raw": "",
-      "rooms": null,
-      "m2": null,
-      "raw_details": "1/26 1.200 €/mes piso con terraza en alquiler en calle deportista pitu perramón san blas, alicante / alacant 55 m² 1 hab. 1 baños 3º",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Piso con terraza en alquiler en Calle Deportista Pitu Perram",
-      "lat": 38.3580584,
-      "lon": -0.5011596,
-      "pois": {
-        "supermarket": [],
-        "gym": [],
-        "pharmacy": [],
-        "public_transport": [],
-        "green_space": [],
-        "restaurant": []
-      },
-      "nearest_supermarket_m": null,
-      "nearest_supermarket_name": null,
-      "nearest_supermarket_walk_min": null,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": null,
-      "nearest_pharmacy_name": null,
-      "nearest_pharmacy_walk_min": null,
-      "nearest_public_transport_m": null,
-      "nearest_public_transport_name": null,
-      "nearest_public_transport_walk_min": null,
-      "nearest_green_space_m": null,
-      "nearest_green_space_name": null,
-      "nearest_green_space_walk_min": null,
-      "nearest_restaurant_m": null,
-      "nearest_restaurant_name": null,
-      "nearest_restaurant_walk_min": null,
-      "scores": {
-        "price": 23.7,
-        "supermarket": 0,
-        "gym": 0,
-        "other_pois": 0,
-        "priority_brands": 0.0,
-        "penalty": 0,
-        "total": 23.7
-      },
-      "grade": "D — Fraco",
-      "alerts": []
-    },
-    {
-      "source": "habitaclia",
-      "city": "alicante",
       "title": "Piso con ascensor en alquiler en Calle Churruca",
       "url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-churruca/centro/alicante-alacant/17b8338c-66d8-4191-b968-77dab9062925/d",
       "price": 200,
@@ -6479,8 +6776,8 @@
       "is_seasonal": false,
       "_geocoded": true,
       "_geocoded_from": "Piso con ascensor en alquiler en Calle Churruca",
-      "lat": 38.3412737,
-      "lon": -0.4927664,
+      "lat": 38.3430634,
+      "lon": -0.4940241,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -6630,6 +6927,166 @@
       },
       "grade": "D — Fraco",
       "alerts": []
+    },
+    {
+      "source": "habitaclia",
+      "city": "alicante",
+      "title": "Apartamento con ascensor en alquiler en Médico Manero Molla",
+      "url": "https://www.habitaclia.com/alquiler/apartamento/medico-manero-molla/centro/alicante-alacant/b8e92cf9-227d-41e0-b95b-9ecad3f59b7e/d",
+      "price": 800,
+      "location": "",
+      "location_raw": "",
+      "rooms": null,
+      "m2": null,
+      "raw_details": "1/29 1.800 €/mes apartamento con ascensor en alquiler en médico manero molla centro, alicante / alacant 85 m² 2 hab. 2 baños",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": false,
+      "_geocoded_from": "fallback:city_center",
+      "lat": 38.3452,
+      "lon": -0.481,
+      "pois": {
+        "supermarket": [
+          {
+            "name": "Spar",
+            "brand": "Spar",
+            "lat": 38.3451037,
+            "lon": -0.4794691,
+            "distance_meters": 134,
+            "walk_minutes": 1.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Carrefour City",
+            "brand": "",
+            "lat": 38.3448914,
+            "lon": -0.4837271,
+            "distance_meters": 240,
+            "walk_minutes": 3.0,
+            "address": "",
+            "priority_brand": "Carrefour"
+          },
+          {
+            "name": "Udaco",
+            "brand": "",
+            "lat": 38.3459736,
+            "lon": -0.4839068,
+            "distance_meters": 268,
+            "walk_minutes": 3.3,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Supermercado San Fernando",
+            "brand": "",
+            "lat": 38.3436704,
+            "lon": -0.4835319,
+            "distance_meters": 279,
+            "walk_minutes": 3.5,
+            "address": "Carrer de Sant Ferran 28",
+            "priority_brand": null
+          },
+          {
+            "name": "Suma",
+            "brand": "Suma",
+            "lat": 38.3469514,
+            "lon": -0.4843385,
+            "distance_meters": 350,
+            "walk_minutes": 4.4,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "gym": [],
+        "pharmacy": [],
+        "public_transport": [],
+        "green_space": [],
+        "restaurant": [
+          {
+            "name": "Titi gourmet",
+            "brand": "",
+            "lat": 38.3456339,
+            "lon": -0.4811277,
+            "distance_meters": 50,
+            "walk_minutes": 0.6,
+            "address": "Plaça de la Santíssima Faç 8",
+            "priority_brand": null
+          },
+          {
+            "name": "Plaza 6",
+            "brand": "",
+            "lat": 38.3456239,
+            "lon": -0.4813856,
+            "distance_meters": 58,
+            "walk_minutes": 0.7,
+            "address": "Plaça de la Santíssima Faç 6",
+            "priority_brand": null
+          },
+          {
+            "name": "Casa Ibarra",
+            "brand": "",
+            "lat": 38.3453343,
+            "lon": -0.4816595,
+            "distance_meters": 59,
+            "walk_minutes": 0.7,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "Racó",
+            "brand": "",
+            "lat": 38.3448396,
+            "lon": -0.4815571,
+            "distance_meters": 63,
+            "walk_minutes": 0.8,
+            "address": "",
+            "priority_brand": null
+          },
+          {
+            "name": "La Taberna Santa Faz",
+            "brand": "",
+            "lat": 38.3454102,
+            "lon": -0.4816845,
+            "distance_meters": 64,
+            "walk_minutes": 0.8,
+            "address": "",
+            "priority_brand": null
+          }
+        ]
+      },
+      "nearest_supermarket_m": 134,
+      "nearest_supermarket_name": "Spar",
+      "nearest_supermarket_walk_min": 1.7,
+      "nearest_gym_m": null,
+      "nearest_gym_name": null,
+      "nearest_gym_walk_min": null,
+      "nearest_pharmacy_m": null,
+      "nearest_pharmacy_name": null,
+      "nearest_pharmacy_walk_min": null,
+      "nearest_public_transport_m": null,
+      "nearest_public_transport_name": null,
+      "nearest_public_transport_walk_min": null,
+      "nearest_green_space_m": null,
+      "nearest_green_space_name": null,
+      "nearest_green_space_walk_min": null,
+      "nearest_restaurant_m": 50,
+      "nearest_restaurant_name": "Titi gourmet",
+      "nearest_restaurant_walk_min": 0.6,
+      "scores": {
+        "price": 4.7,
+        "supermarket": 25,
+        "gym": 0,
+        "other_pois": 0,
+        "priority_brands": 2.5,
+        "penalty": -10,
+        "total": 22.2
+      },
+      "grade": "D — Fraco",
+      "alerts": [
+        "📍 Localização imprecisa"
+      ]
     },
     {
       "source": "habitaclia",
@@ -6954,166 +7411,6 @@
     {
       "source": "habitaclia",
       "city": "alicante",
-      "title": "Apartamento con ascensor en alquiler en Médico Manero Molla",
-      "url": "https://www.habitaclia.com/alquiler/apartamento/medico-manero-molla/centro/alicante-alacant/b8e92cf9-227d-41e0-b95b-9ecad3f59b7e/d",
-      "price": 800,
-      "location": "",
-      "location_raw": "",
-      "rooms": null,
-      "m2": null,
-      "raw_details": "1/29 1.800 €/mes apartamento con ascensor en alquiler en médico manero molla centro, alicante / alacant 85 m² 2 hab. 2 baños",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": false,
-      "_geocoded_from": "fallback:city_center",
-      "lat": 38.3452,
-      "lon": -0.481,
-      "pois": {
-        "supermarket": [
-          {
-            "name": "Spar",
-            "brand": "Spar",
-            "lat": 38.3451037,
-            "lon": -0.4794691,
-            "distance_meters": 134,
-            "walk_minutes": 1.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Carrefour City",
-            "brand": "",
-            "lat": 38.3448914,
-            "lon": -0.4837271,
-            "distance_meters": 240,
-            "walk_minutes": 3.0,
-            "address": "",
-            "priority_brand": "Carrefour"
-          },
-          {
-            "name": "Udaco",
-            "brand": "",
-            "lat": 38.3459736,
-            "lon": -0.4839068,
-            "distance_meters": 268,
-            "walk_minutes": 3.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Supermercado San Fernando",
-            "brand": "",
-            "lat": 38.3436704,
-            "lon": -0.4835319,
-            "distance_meters": 279,
-            "walk_minutes": 3.5,
-            "address": "Carrer de Sant Ferran 28",
-            "priority_brand": null
-          },
-          {
-            "name": "Suma",
-            "brand": "Suma",
-            "lat": 38.3469514,
-            "lon": -0.4843385,
-            "distance_meters": 350,
-            "walk_minutes": 4.4,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "gym": [],
-        "pharmacy": [],
-        "public_transport": [],
-        "green_space": [],
-        "restaurant": [
-          {
-            "name": "Titi gourmet",
-            "brand": "",
-            "lat": 38.3456339,
-            "lon": -0.4811277,
-            "distance_meters": 50,
-            "walk_minutes": 0.6,
-            "address": "Plaça de la Santíssima Faç 8",
-            "priority_brand": null
-          },
-          {
-            "name": "Plaza 6",
-            "brand": "",
-            "lat": 38.3456239,
-            "lon": -0.4813856,
-            "distance_meters": 58,
-            "walk_minutes": 0.7,
-            "address": "Plaça de la Santíssima Faç 6",
-            "priority_brand": null
-          },
-          {
-            "name": "Casa Ibarra",
-            "brand": "",
-            "lat": 38.3453343,
-            "lon": -0.4816595,
-            "distance_meters": 59,
-            "walk_minutes": 0.7,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Racó",
-            "brand": "",
-            "lat": 38.3448396,
-            "lon": -0.4815571,
-            "distance_meters": 63,
-            "walk_minutes": 0.8,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "La Taberna Santa Faz",
-            "brand": "",
-            "lat": 38.3454102,
-            "lon": -0.4816845,
-            "distance_meters": 64,
-            "walk_minutes": 0.8,
-            "address": "",
-            "priority_brand": null
-          }
-        ]
-      },
-      "nearest_supermarket_m": 134,
-      "nearest_supermarket_name": "Spar",
-      "nearest_supermarket_walk_min": 1.7,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": null,
-      "nearest_pharmacy_name": null,
-      "nearest_pharmacy_walk_min": null,
-      "nearest_public_transport_m": null,
-      "nearest_public_transport_name": null,
-      "nearest_public_transport_walk_min": null,
-      "nearest_green_space_m": null,
-      "nearest_green_space_name": null,
-      "nearest_green_space_walk_min": null,
-      "nearest_restaurant_m": 50,
-      "nearest_restaurant_name": "Titi gourmet",
-      "nearest_restaurant_walk_min": 0.6,
-      "scores": {
-        "price": 4.7,
-        "supermarket": 25,
-        "gym": 0,
-        "other_pois": 0,
-        "priority_brands": 2.5,
-        "penalty": -10,
-        "total": 22.2
-      },
-      "grade": "D — Fraco",
-      "alerts": [
-        "📍 Localização imprecisa"
-      ]
-    },
-    {
-      "source": "habitaclia",
-      "city": "alicante",
       "title": "Apartamento con terraza en alquiler en Avenida de Niza",
       "url": "https://www.habitaclia.com/alquiler/apartamento/avenida-de-niza/playa-de-san-juan-el-cabo-de-las-huertas/alicante-alacant/2220f816-64ce-4e28-8d7f-5c99587b5f55/d",
       "price": 250,
@@ -7127,8 +7424,8 @@
       "is_seasonal": false,
       "_geocoded": true,
       "_geocoded_from": "Apartamento con terraza en alquiler en Avenida de Niza",
-      "lat": 38.3775125,
-      "lon": -0.4105203,
+      "lat": 38.3728824,
+      "lon": -0.4105098,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -7438,8 +7735,8 @@
       "is_seasonal": false,
       "_geocoded": true,
       "_geocoded_from": "Piso con terraza en alquiler en Avenida de Salamanca",
-      "lat": 38.3474991,
-      "lon": -0.4940048,
+      "lat": 38.3466642,
+      "lon": -0.4942021,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -7870,8 +8167,8 @@
       "is_seasonal": false,
       "_geocoded": true,
       "_geocoded_from": "Piso con terraza en alquiler en Avenida de Niza",
-      "lat": 38.3775125,
-      "lon": -0.4105203,
+      "lat": 38.3728824,
+      "lon": -0.4105098,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -8336,93 +8633,6 @@
     {
       "source": "habitaclia",
       "city": "alicante",
-      "title": "Piso con terraza en alquiler en Avenida Pintor Xavier Soler",
-      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/avenida-pintor-xavier-soler/garbinet-vistahermosa/alicante-alacant/cd5859e6-2892-4a10-99ca-fa07bca871a9/d",
-      "price": 600,
-      "location": "",
-      "location_raw": "",
-      "rooms": null,
-      "m2": null,
-      "raw_details": "1/36 1 1 1.600 €/mes piso con terraza en alquiler en avenida pintor xavier soler garbinet - vistahermosa, alicante / alacant 166 m² 4 hab. 2 baños 6º",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Piso con terraza en alquiler en Avenida Pintor Xavier Soler",
-      "lat": 38.364692,
-      "lon": -0.4689968,
-      "pois": {
-        "supermarket": [],
-        "gym": [],
-        "pharmacy": [
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 38.3628824,
-            "lon": -0.473254,
-            "distance_meters": 422,
-            "walk_minutes": 5.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Juan García Ortiz",
-            "brand": "",
-            "lat": 38.3588079,
-            "lon": -0.4727597,
-            "distance_meters": 732,
-            "walk_minutes": 9.1,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Bulevar del Plà",
-            "brand": "",
-            "lat": 38.3625459,
-            "lon": -0.4778909,
-            "distance_meters": 811,
-            "walk_minutes": 10.1,
-            "address": "Carrer dels Germans Doctors Server Cerdá 2",
-            "priority_brand": null
-          }
-        ],
-        "public_transport": [],
-        "green_space": [],
-        "restaurant": []
-      },
-      "nearest_supermarket_m": null,
-      "nearest_supermarket_name": null,
-      "nearest_supermarket_walk_min": null,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": 422,
-      "nearest_pharmacy_name": "Sem nome",
-      "nearest_pharmacy_walk_min": 5.3,
-      "nearest_public_transport_m": null,
-      "nearest_public_transport_name": null,
-      "nearest_public_transport_walk_min": null,
-      "nearest_green_space_m": null,
-      "nearest_green_space_name": null,
-      "nearest_green_space_walk_min": null,
-      "nearest_restaurant_m": null,
-      "nearest_restaurant_name": null,
-      "nearest_restaurant_walk_min": null,
-      "scores": {
-        "price": 11.1,
-        "supermarket": 0,
-        "gym": 0,
-        "other_pois": 3.8,
-        "priority_brands": 0.0,
-        "penalty": 0,
-        "total": 14.8
-      },
-      "grade": "D — Fraco",
-      "alerts": []
-    },
-    {
-      "source": "habitaclia",
-      "city": "alicante",
       "title": "Chalet con terraza en alquiler en Calle Mar Báltico",
       "url": "https://www.habitaclia.com/alquiler/chalet/calle-mar-baltico/partidas-de-alicante/alicante-alacant/5b1d473b-3b38-4305-a66c-382dc5baa4ce/d",
       "price": 495,
@@ -8436,8 +8646,8 @@
       "is_seasonal": false,
       "_geocoded": true,
       "_geocoded_from": "Chalet con terraza en alquiler en Calle Mar Báltico",
-      "lat": 38.4186202,
-      "lon": -0.5759957,
+      "lat": 38.4181885,
+      "lon": -0.5791589,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -8479,21 +8689,21 @@
     {
       "source": "habitaclia",
       "city": "alicante",
-      "title": "Apartamento con ascensor en alquiler en Avenida San Sebastián 17",
-      "url": "https://www.habitaclia.com/alquiler/apartamento/avenida-san-sebastian-17/playa-de-san-juan-el-cabo-de-las-huertas/alicante-alacant/e294f9b6-f25e-4d92-a66b-430648d567b9/d",
+      "title": "Adosado con terraza en alquiler en Calle Procuradores de los Tribunales 18",
+      "url": "https://www.habitaclia.com/alquiler/casa-adosada/calle-procuradores-de-los-tribunales-18/garbinet-vistahermosa/alicante-alacant/a660747a-8f20-48e9-98b0-1c62a9263903/d",
       "price": 500,
       "location": "",
       "location_raw": "",
       "rooms": null,
       "m2": null,
-      "raw_details": "alquiler temporal 1/26 4.500 €/mes apartamento con ascensor en alquiler en avenida san sebastián 17 playa de san juan - el cabo de las huertas, alicante / alacant 110 m² 3 hab. 2 baños 7º",
+      "raw_details": "1/43 1 3.500 €/mes adosado con terraza en alquiler en calle procuradores de los tribunales 18 garbinet - vistahermosa, alicante / alacant 186 m² 4 hab. 3 baños",
       "kitchen_type": "unknown",
       "has_cooktop_only": false,
       "is_seasonal": false,
       "_geocoded": true,
-      "_geocoded_from": "Apartamento con ascensor en alquiler en Avenida San Sebastiá",
-      "lat": 38.138691,
-      "lon": -0.673227,
+      "_geocoded_from": "Adosado con terraza en alquiler en Calle Procuradores de los",
+      "lat": 38.3745561,
+      "lon": -0.4588613,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -8535,21 +8745,21 @@
     {
       "source": "habitaclia",
       "city": "alicante",
-      "title": "Piso con terraza en alquiler en Calle de la Virgen del Socorro",
-      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/calle-de-la-virgen-del-socorro/centro/alicante-alacant/bb87268e-6917-4663-b91a-9b4406238500/d",
+      "title": "Apartamento con ascensor en alquiler en Avenida San Sebastián 17",
+      "url": "https://www.habitaclia.com/alquiler/apartamento/avenida-san-sebastian-17/playa-de-san-juan-el-cabo-de-las-huertas/alicante-alacant/e294f9b6-f25e-4d92-a66b-430648d567b9/d",
       "price": 500,
       "location": "",
       "location_raw": "",
       "rooms": null,
       "m2": null,
-      "raw_details": "1/23 1.500 €/mes ha bajado 50 € piso con terraza en alquiler en calle de la virgen del socorro centro, alicante / alacant 130 m² 3 hab. 2 baños",
+      "raw_details": "alquiler temporal 1/26 4.500 €/mes apartamento con ascensor en alquiler en avenida san sebastián 17 playa de san juan - el cabo de las huertas, alicante / alacant 110 m² 3 hab. 2 baños 7º",
       "kitchen_type": "unknown",
       "has_cooktop_only": false,
       "is_seasonal": false,
       "_geocoded": true,
-      "_geocoded_from": "Piso con terraza en alquiler en Calle de la Virgen del Socor",
-      "lat": 38.3472314,
-      "lon": -0.4764186,
+      "_geocoded_from": "Apartamento con ascensor en alquiler en Avenida San Sebastiá",
+      "lat": 38.138691,
+      "lon": -0.673227,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -8716,8 +8926,8 @@
       "is_seasonal": false,
       "_geocoded": true,
       "_geocoded_from": "Ático con terraza en alquiler en Calle Tomás López Torregros",
-      "lat": 38.3467458,
-      "lon": -0.4846562,
+      "lat": 38.3474772,
+      "lon": -0.4852364,
       "pois": {
         "supermarket": [],
         "gym": [],
@@ -8752,145 +8962,6 @@
         "priority_brands": 0.0,
         "penalty": 0,
         "total": 14.2
-      },
-      "grade": "D — Fraco",
-      "alerts": []
-    },
-    {
-      "source": "pisos.com",
-      "city": "granada",
-      "title": "Piso en Carretera de La Sierra",
-      "url": "https://www.pisos.com/alquilar/piso-carretera_de_la_sierra-67505926642_100500/",
-      "price": 800,
-      "location": "Carretera de la Sierra (Distrito Genil. Granada Capital)",
-      "location_raw": "Carretera de la Sierra (Distrito Genil. Granada Capital)",
-      "rooms": 2,
-      "m2": null,
-      "raw_details": "1 /20 top 800 € /mes piso en carretera de la sierra carretera de la sierra (distrito genil. granada capital) 2 habs. 1 baño 68 m² 1ª planta ponemos en alquiler este maravilloso piso amueblado, ubicado en una casa de dos plantas con encantador jardín. la vivienda ocupa la primera planta con entrada i",
-      "kitchen_type": "unknown",
-      "has_cooktop_only": false,
-      "is_seasonal": false,
-      "_geocoded": true,
-      "_geocoded_from": "Piso en Carretera de La Sierra",
-      "lat": 37.1676928,
-      "lon": -3.5715307,
-      "pois": {
-        "supermarket": [
-          {
-            "name": "Covirán",
-            "brand": "Covirán",
-            "lat": 37.1648172,
-            "lon": -3.5817202,
-            "distance_meters": 958,
-            "walk_minutes": 12.0,
-            "address": "Calle El Calar",
-            "priority_brand": "Covirán"
-          }
-        ],
-        "gym": [],
-        "pharmacy": [],
-        "public_transport": [],
-        "green_space": [
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1636002,
-            "lon": -3.5685095,
-            "distance_meters": 528,
-            "walk_minutes": 6.6,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Parque de las niñas",
-            "brand": "",
-            "lat": 37.164524,
-            "lon": -3.5651927,
-            "distance_meters": 663,
-            "walk_minutes": 8.3,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1640441,
-            "lon": -3.578296,
-            "distance_meters": 724,
-            "walk_minutes": 9.0,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.159962,
-            "lon": -3.5780483,
-            "distance_meters": 1036,
-            "walk_minutes": 12.9,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Sem nome",
-            "brand": "",
-            "lat": 37.1639314,
-            "lon": -3.5825422,
-            "distance_meters": 1062,
-            "walk_minutes": 13.3,
-            "address": "",
-            "priority_brand": null
-          }
-        ],
-        "restaurant": [
-          {
-            "name": "Puerta de la Alhambra",
-            "brand": "",
-            "lat": 37.1639931,
-            "lon": -3.57199,
-            "distance_meters": 413,
-            "walk_minutes": 5.2,
-            "address": "",
-            "priority_brand": null
-          },
-          {
-            "name": "Albanta",
-            "brand": "",
-            "lat": 37.1628696,
-            "lon": -3.5698094,
-            "distance_meters": 558,
-            "walk_minutes": 7.0,
-            "address": "Calle Sala de las Dos Hermanas 3",
-            "priority_brand": null
-          }
-        ]
-      },
-      "nearest_supermarket_m": 958,
-      "nearest_supermarket_name": "Covirán",
-      "nearest_supermarket_walk_min": 12.0,
-      "nearest_gym_m": null,
-      "nearest_gym_name": null,
-      "nearest_gym_walk_min": null,
-      "nearest_pharmacy_m": null,
-      "nearest_pharmacy_name": null,
-      "nearest_pharmacy_walk_min": null,
-      "nearest_public_transport_m": null,
-      "nearest_public_transport_name": null,
-      "nearest_public_transport_walk_min": null,
-      "nearest_green_space_m": 528,
-      "nearest_green_space_name": "Sem nome",
-      "nearest_green_space_walk_min": 6.6,
-      "nearest_restaurant_m": 413,
-      "nearest_restaurant_name": "Puerta de la Alhambra",
-      "nearest_restaurant_walk_min": 5.2,
-      "scores": {
-        "price": 0,
-        "supermarket": 6.2,
-        "gym": 0,
-        "other_pois": 3.8,
-        "priority_brands": 2.5,
-        "penalty": 0,
-        "total": 12.5
       },
       "grade": "D — Fraco",
       "alerts": []
@@ -9097,6 +9168,62 @@
     {
       "source": "habitaclia",
       "city": "alicante",
+      "title": "Piso con terraza en alquiler en Avenida Pintor Xavier Soler",
+      "url": "https://www.habitaclia.com/alquiler/planta-intermedia/avenida-pintor-xavier-soler/garbinet-vistahermosa/alicante-alacant/cd5859e6-2892-4a10-99ca-fa07bca871a9/d",
+      "price": 600,
+      "location": "",
+      "location_raw": "",
+      "rooms": null,
+      "m2": null,
+      "raw_details": "1/36 1 1 1.600 €/mes piso con terraza en alquiler en avenida pintor xavier soler garbinet - vistahermosa, alicante / alacant 166 m² 4 hab. 2 baños 6º",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Piso con terraza en alquiler en Avenida Pintor Xavier Soler",
+      "lat": 38.364692,
+      "lon": -0.4689968,
+      "pois": {
+        "supermarket": [],
+        "gym": [],
+        "pharmacy": [],
+        "public_transport": [],
+        "green_space": [],
+        "restaurant": []
+      },
+      "nearest_supermarket_m": null,
+      "nearest_supermarket_name": null,
+      "nearest_supermarket_walk_min": null,
+      "nearest_gym_m": null,
+      "nearest_gym_name": null,
+      "nearest_gym_walk_min": null,
+      "nearest_pharmacy_m": null,
+      "nearest_pharmacy_name": null,
+      "nearest_pharmacy_walk_min": null,
+      "nearest_public_transport_m": null,
+      "nearest_public_transport_name": null,
+      "nearest_public_transport_walk_min": null,
+      "nearest_green_space_m": null,
+      "nearest_green_space_name": null,
+      "nearest_green_space_walk_min": null,
+      "nearest_restaurant_m": null,
+      "nearest_restaurant_name": null,
+      "nearest_restaurant_walk_min": null,
+      "scores": {
+        "price": 11.1,
+        "supermarket": 0,
+        "gym": 0,
+        "other_pois": 0,
+        "priority_brands": 0.0,
+        "penalty": 0,
+        "total": 11.1
+      },
+      "grade": "D — Fraco",
+      "alerts": []
+    },
+    {
+      "source": "habitaclia",
+      "city": "alicante",
       "title": "Casa en alquiler en Pla - Carolinas",
       "url": "https://www.habitaclia.com/alquiler/vivienda/pla-carolinas/alicante-alacant/a20982a6-f827-4713-ae37-62ae22bb93ed/d",
       "price": 600,
@@ -9104,7 +9231,7 @@
       "location_raw": "",
       "rooms": null,
       "m2": null,
-      "raw_details": "alquiler temporal 1/13 1 1.600 €/mes casa en alquiler en pla - carolinas alicante / alacant, alicante 85 m² 3 hab. 2 baños",
+      "raw_details": "1/13 1 1.600 €/mes casa en alquiler en pla - carolinas alicante / alacant, alicante 85 m² 3 hab. 2 baños",
       "kitchen_type": "unknown",
       "has_cooktop_only": false,
       "is_seasonal": false,
@@ -9543,6 +9670,73 @@
       "alerts": []
     },
     {
+      "source": "pisos.com",
+      "city": "granada",
+      "title": "Piso en Camino de Ronda, 57",
+      "url": "https://www.pisos.com/alquilar/piso-camino_de_ronda18004-70012794391_100500/",
+      "price": 900,
+      "location": "Camino de Ronda (Distrito Ronda. Granada Capital)",
+      "location_raw": "Camino de Ronda (Distrito Ronda. Granada Capital)",
+      "rooms": 3,
+      "m2": null,
+      "raw_details": "1 /40 destacado 900 € /mes piso en camino de ronda, 57 camino de ronda (distrito ronda. granada capital) 3 habs. 1 baño 99 m² 5ª planta si andas buscando un buen piso reformado para alquilar en las mejores condiciones esta es una muy buen oportunidad, ya que este pi... llamar contactar avísame si ba",
+      "kitchen_type": "unknown",
+      "has_cooktop_only": false,
+      "is_seasonal": false,
+      "_geocoded": true,
+      "_geocoded_from": "Piso en Camino de Ronda, 57",
+      "lat": 37.1701666,
+      "lon": -3.631428,
+      "pois": {
+        "supermarket": [],
+        "gym": [],
+        "pharmacy": [],
+        "public_transport": [],
+        "green_space": [
+          {
+            "name": "Parque de las Alquerías",
+            "brand": "",
+            "lat": 37.1852843,
+            "lon": -3.6278495,
+            "distance_meters": 1711,
+            "walk_minutes": 21.4,
+            "address": "",
+            "priority_brand": null
+          }
+        ],
+        "restaurant": []
+      },
+      "nearest_supermarket_m": null,
+      "nearest_supermarket_name": null,
+      "nearest_supermarket_walk_min": null,
+      "nearest_gym_m": null,
+      "nearest_gym_name": null,
+      "nearest_gym_walk_min": null,
+      "nearest_pharmacy_m": null,
+      "nearest_pharmacy_name": null,
+      "nearest_pharmacy_walk_min": null,
+      "nearest_public_transport_m": null,
+      "nearest_public_transport_name": null,
+      "nearest_public_transport_walk_min": null,
+      "nearest_green_space_m": 1711,
+      "nearest_green_space_name": "Parque de las Alquerías",
+      "nearest_green_space_walk_min": 21.4,
+      "nearest_restaurant_m": null,
+      "nearest_restaurant_name": null,
+      "nearest_restaurant_walk_min": null,
+      "scores": {
+        "price": 0,
+        "supermarket": 0,
+        "gym": 0,
+        "other_pois": 1.2,
+        "priority_brands": 0.0,
+        "penalty": 0,
+        "total": 1.2
+      },
+      "grade": "D — Fraco",
+      "alerts": []
+    },
+    {
       "source": "habitaclia",
       "city": "alicante",
       "title": "Adosado con terraza en alquiler en Calle Tridente 4",
@@ -9769,13 +9963,13 @@
       "query": "leche en polvo entera",
       "consumo_mensal": "3×500g",
       "nota_dieta": "100g/dia no shake",
-      "product_name": "Leche de continuación en polvo 2 Nativa Nestlé",
-      "brand": "Nativa",
-      "price_eur": 12.95,
+      "product_name": "Leche de continuación en polvo 2 Nidina Nestlé",
+      "brand": "Nidina",
+      "price_eur": 14.95,
       "unit": null,
       "unit_size": "None",
       "price_per_unit": null,
-      "url": "https://tienda.mercadona.es/product/9407",
+      "url": "https://tienda.mercadona.es/product/9408",
       "scraped_date": "2026-12-23",
       "market": "Mercadona",
       "price_change_pct": null,
@@ -9916,13 +10110,13 @@
       "query": "patatas",
       "consumo_mensal": "6kg",
       "nota_dieta": "200g/dia — substitui cuscuz jantar",
-      "product_name": "Patatas fritas extra crujientes Hacendado",
-      "brand": "Hacendado",
-      "price_eur": 1.35,
+      "product_name": "Patatas",
+      "brand": null,
+      "price_eur": 4.3,
       "unit": null,
       "unit_size": "None",
       "price_per_unit": null,
-      "url": "https://tienda.mercadona.es/product/86146",
+      "url": "https://tienda.mercadona.es/product/69099",
       "scraped_date": "2026-12-23",
       "market": "Mercadona",
       "price_change_pct": null,
@@ -10903,13 +11097,13 @@
       "query": "leche en polvo entera",
       "consumo_mensal": "3×500g",
       "nota_dieta": "100g/dia no shake",
-      "product_name": "Leche de continuación en polvo 2 Nativa Nestlé",
-      "brand": "Nativa",
-      "price_eur": 12.95,
+      "product_name": "Leche de continuación en polvo 2 Nidina Nestlé",
+      "brand": "Nidina",
+      "price_eur": 14.95,
       "unit": null,
       "unit_size": "None",
       "price_per_unit": null,
-      "url": "https://tienda.mercadona.es/product/9407",
+      "url": "https://tienda.mercadona.es/product/9408",
       "scraped_date": "2026-12-23",
       "market": "Mercadona",
       "price_change_pct": null,
@@ -11050,13 +11244,13 @@
       "query": "patatas",
       "consumo_mensal": "6kg",
       "nota_dieta": "200g/dia — substitui cuscuz jantar",
-      "product_name": "Patatas fritas extra crujientes Hacendado",
-      "brand": "Hacendado",
-      "price_eur": 1.35,
+      "product_name": "Patatas",
+      "brand": null,
+      "price_eur": 4.3,
       "unit": null,
       "unit_size": "None",
       "price_per_unit": null,
-      "url": "https://tienda.mercadona.es/product/86146",
+      "url": "https://tienda.mercadona.es/product/69099",
       "scraped_date": "2026-12-23",
       "market": "Mercadona",
       "price_change_pct": null,
@@ -12016,13 +12210,13 @@
       "query": "leche en polvo entera",
       "consumo_mensal": "3×500g",
       "nota_dieta": "100g/dia no shake",
-      "product_name": "Leche de continuación en polvo 2 Nativa Nestlé",
-      "brand": "Nativa",
-      "price_eur": 12.95,
+      "product_name": "Leche de continuación en polvo 2 Nidina Nestlé",
+      "brand": "Nidina",
+      "price_eur": 14.95,
       "unit": null,
       "unit_size": "None",
       "price_per_unit": null,
-      "url": "https://tienda.mercadona.es/product/9407",
+      "url": "https://tienda.mercadona.es/product/9408",
       "scraped_date": "2026-12-23",
       "market": "Mercadona",
       "price_change_pct": null,
@@ -12163,13 +12357,13 @@
       "query": "patatas",
       "consumo_mensal": "6kg",
       "nota_dieta": "200g/dia — substitui cuscuz jantar",
-      "product_name": "Patatas fritas extra crujientes Hacendado",
-      "brand": "Hacendado",
-      "price_eur": 1.35,
+      "product_name": "Patatas",
+      "brand": null,
+      "price_eur": 4.3,
       "unit": null,
       "unit_size": "None",
       "price_per_unit": null,
-      "url": "https://tienda.mercadona.es/product/86146",
+      "url": "https://tienda.mercadona.es/product/69099",
       "scraped_date": "2026-12-23",
       "market": "Mercadona",
       "price_change_pct": null,
@@ -13143,14 +13337,14 @@
         },
         {
           "item": "patatas",
-          "product_name": "Patatas fritas extra crujientes Hacendado",
+          "product_name": "Patatas fritas clásicas Hacendado",
           "category": "carboidrato",
           "consumo_mensal": "6kg",
           "nota_dieta": "200g/dia — substitui cuscuz jantar",
-          "price_mercadona": 1.35,
+          "price_mercadona": 1.8,
           "best_market": "DIA Granada",
-          "best_price": 1.08,
-          "economy": 0.27,
+          "best_price": 1.44,
+          "economy": 0.36,
           "pct_saved": 20.0,
           "trend": "—",
           "change_pct": null
@@ -13464,14 +13658,14 @@
           "change_pct": null
         }
       ],
-      "total_mercadona": 77.07,
-      "total_otimizado": 69.57,
-      "total_economy": 7.5,
-      "pct_total_saved": 9.7,
+      "total_mercadona": 77.52,
+      "total_otimizado": 69.93,
+      "total_economy": 7.59,
+      "pct_total_saved": 9.8,
       "por_mercado": {
         "Mercadona": 29.07,
         "Lidl Granada (Calle Palencia)": 35.66,
-        "DIA Granada": 4.84
+        "DIA Granada": 5.2
       },
       "num_items": 30
     },
@@ -13579,14 +13773,14 @@
         },
         {
           "item": "patatas",
-          "product_name": "Patatas fritas extra crujientes Hacendado",
+          "product_name": "Patatas fritas clásicas Hacendado",
           "category": "carboidrato",
           "consumo_mensal": "6kg",
           "nota_dieta": "200g/dia — substitui cuscuz jantar",
-          "price_mercadona": 1.35,
+          "price_mercadona": 1.8,
           "best_market": "DIA Alicante",
-          "best_price": 1.08,
-          "economy": 0.27,
+          "best_price": 1.44,
+          "economy": 0.36,
           "pct_saved": 20.0,
           "trend": "—",
           "change_pct": null
@@ -13900,14 +14094,14 @@
           "change_pct": null
         }
       ],
-      "total_mercadona": 77.47,
-      "total_otimizado": 74.58,
-      "total_economy": 2.89,
-      "pct_total_saved": 3.7,
+      "total_mercadona": 77.92,
+      "total_otimizado": 74.94,
+      "total_economy": 2.98,
+      "pct_total_saved": 3.8,
       "por_mercado": {
         "Mercadona": 46.410000000000004,
         "Consum Alicante": 25.529999999999998,
-        "DIA Alicante": 2.6399999999999997
+        "DIA Alicante": 3.0
       },
       "num_items": 30
     },
@@ -14015,14 +14209,14 @@
         },
         {
           "item": "patatas",
-          "product_name": "Patatas fritas extra crujientes Hacendado",
+          "product_name": "Patatas fritas clásicas Hacendado",
           "category": "carboidrato",
           "consumo_mensal": "6kg",
           "nota_dieta": "200g/dia — substitui cuscuz jantar",
-          "price_mercadona": 1.35,
+          "price_mercadona": 1.8,
           "best_market": "DIA Nerja",
-          "best_price": 1.08,
-          "economy": 0.27,
+          "best_price": 1.44,
+          "economy": 0.36,
           "pct_saved": 20.0,
           "trend": "—",
           "change_pct": null
@@ -14336,13 +14530,13 @@
           "change_pct": null
         }
       ],
-      "total_mercadona": 77.07,
-      "total_otimizado": 75.86,
-      "total_economy": 1.21,
-      "pct_total_saved": 1.6,
+      "total_mercadona": 77.52,
+      "total_otimizado": 76.22,
+      "total_economy": 1.3,
+      "pct_total_saved": 1.7,
       "por_mercado": {
         "Mercadona": 71.02,
-        "DIA Nerja": 4.84
+        "DIA Nerja": 5.2
       },
       "num_items": 30
     }
