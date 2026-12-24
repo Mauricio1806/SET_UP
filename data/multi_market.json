@@ -271,24 +271,24 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 35.0,
+        "best_price": null,
         "merc_price": null,
-        "opt_monthly": 17.5,
+        "opt_monthly": null,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": true
+        "is_real_price": false
       },
       {
         "query": "proteina whey",
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": 82.0,
+        "best_price": null,
         "merc_price": null,
-        "opt_monthly": 82.0,
+        "opt_monthly": null,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": true
+        "is_real_price": false
       },
       {
         "query": "champu anticaspa hombre",
@@ -364,16 +364,15 @@
       }
     ],
     "total_mercadona": 189.18,
-    "total_otimizado": 250.89,
-    "total_economy": -61.71,
-    "pct_saved": -32.6,
+    "total_otimizado": 151.39,
+    "total_economy": 37.79,
+    "pct_saved": 20.0,
     "by_market": {
-      "DIA": 151.39000000000004,
-      "Amazon.es": 99.5
+      "DIA": 151.39000000000004
     },
     "city_name": "Granada",
-    "pct_total_saved": -32.6,
-    "updated": "2026-12-23 18:10 UTC"
+    "pct_total_saved": 20.0,
+    "updated": "2026-12-24 03:36 UTC"
   },
   "alicante": {
     "city": "alicante",
@@ -647,24 +646,24 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 35.0,
+        "best_price": null,
         "merc_price": null,
-        "opt_monthly": 17.5,
+        "opt_monthly": null,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": true
+        "is_real_price": false
       },
       {
         "query": "proteina whey",
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": 82.0,
+        "best_price": null,
         "merc_price": null,
-        "opt_monthly": 82.0,
+        "opt_monthly": null,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": true
+        "is_real_price": false
       },
       {
         "query": "champu anticaspa hombre",
@@ -740,16 +739,15 @@
       }
     ],
     "total_mercadona": 191.5,
-    "total_otimizado": 252.75,
-    "total_economy": -61.25,
-    "pct_saved": -32.0,
+    "total_otimizado": 153.25,
+    "total_economy": 38.25,
+    "pct_saved": 20.0,
     "by_market": {
-      "DIA": 153.25000000000003,
-      "Amazon.es": 99.5
+      "DIA": 153.25000000000003
     },
     "city_name": "Alicante",
-    "pct_total_saved": -32.0,
-    "updated": "2026-12-23 18:10 UTC"
+    "pct_total_saved": 20.0,
+    "updated": "2026-12-24 03:36 UTC"
   },
   "nerja": {
     "city": "nerja",
@@ -1023,24 +1021,24 @@
         "category": "suplemento",
         "qty": 0.5,
         "best_market": "Amazon.es",
-        "best_price": 35.0,
+        "best_price": null,
         "merc_price": null,
-        "opt_monthly": 17.5,
+        "opt_monthly": null,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": true
+        "is_real_price": false
       },
       {
         "query": "proteina whey",
         "category": "suplemento",
         "qty": 1.0,
         "best_market": "Amazon.es",
-        "best_price": 82.0,
+        "best_price": null,
         "merc_price": null,
-        "opt_monthly": 82.0,
+        "opt_monthly": null,
         "merc_monthly": null,
         "savings_eur": null,
-        "is_real_price": true
+        "is_real_price": false
       },
       {
         "query": "champu anticaspa hombre",
@@ -1116,15 +1114,14 @@
       }
     ],
     "total_mercadona": 189.18,
-    "total_otimizado": 250.89,
-    "total_economy": -61.71,
-    "pct_saved": -32.6,
+    "total_otimizado": 151.39,
+    "total_economy": 37.79,
+    "pct_saved": 20.0,
     "by_market": {
-      "DIA": 151.39000000000004,
-      "Amazon.es": 99.5
+      "DIA": 151.39000000000004
     },
     "city_name": "Nerja",
-    "pct_total_saved": -32.6,
-    "updated": "2026-12-23 18:10 UTC"
+    "pct_total_saved": 20.0,
+    "updated": "2026-12-24 03:36 UTC"
   }
 }
